@@ -1,4 +1,4 @@
-# Northstar Insurance Dashboard
+# Diceus Demo
 
 An Angular dashboard and account management interface built for the Diceus test assignment.
 
