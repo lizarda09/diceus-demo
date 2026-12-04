@@ -11,3 +11,5 @@ services:
         value: /api
       - key: SERVE_FRONTEND
         value: "true"
+      - key: NODE_VERSION
+        value: 22.22.3
