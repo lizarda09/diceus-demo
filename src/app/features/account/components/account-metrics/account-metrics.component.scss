@@ -1,0 +1,175 @@
+:host {
+  display: block;
+}
+.account-section {
+  margin-top: 42px;
+}
+.section-title {
+  margin: 0;
+  color: #e5e7eb;
+  font-size: 28px;
+  font-weight: 400;
+}
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.25fr);
+  gap: 17px;
+  margin: 16px -2.5px 0 14.5px;
+}
+.metric-card {
+  min-width: 0;
+  border: 1px solid #293245;
+  border-radius: 16px;
+  background: #1e2233;
+  min-height: 239px;
+  padding: 22px 24px;
+}
+.metric-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 14px;
+  color: #94a3b8;
+  font-size: 16px;
+  > span:last-child {
+    color: #717c91;
+    font-size: 12px;
+  }
+}
+.metric-card > strong {
+  display: block;
+  color: #e5e7eb;
+  font-size: 42px;
+  font-weight: 400;
+}
+.metric-card > a {
+  display: inline-block;
+  margin-top: 18px;
+  color: #3b82f6;
+  font-size: 13px;
+  text-decoration: none;
+}
+.win-metric > strong {
+  font-size: 46px;
+}
+.blue-dots {
+  color: #3b82f6 !important;
+  letter-spacing: 2px;
+}
+.loss-metric > strong {
+  font-size: 44px;
+}
+.loss-track {
+  height: 10px;
+  margin-top: 14px;
+  border-radius: 8px;
+  background: #313b54;
+  overflow: hidden;
+  span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: #3b82f6;
+  }
+}
+.growth-metric p {
+  margin: 8px 0 0;
+  color: #8a8b98;
+  font-size: 13px;
+}
+.exposure-metric {
+  height: 178px;
+  min-height: 178px;
+  align-self: start;
+  padding: 36px 10px 14px 25px;
+}
+.exposure-metric .metric-heading {
+  margin-bottom: 8px;
+  line-height: 1.2;
+  > span {
+    color: #94a3b8;
+    font-size: 24px;
+    font-weight: 400;
+  }
+}
+.exposure-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 22px;
+  > span {
+    overflow: hidden;
+    color: #c5cad3;
+    font-size: 18px;
+    line-height: 22px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+.exposure-row + .exposure-row {
+  margin-top: 12px;
+}
+.exposure-track {
+  height: 22px;
+  border-radius: 14px;
+  background: #313b54;
+  overflow: hidden;
+  i {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #334773, #3b82f6);
+  }
+}
+@media (max-width: 1600px) and (min-width: 601px) {
+  .exposure-row {
+    grid-template-columns: minmax(0, 0.68fr) minmax(0, 1fr);
+    gap: 12px;
+    > span {
+      font-size: 12px;
+    }
+  }
+}
+@media (max-width: 1300px) and (min-width: 601px) {
+  .metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 850px) {
+  .metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-right: 0;
+    margin-left: 0;
+  }
+}
+@media (max-width: 600px) {
+  .metrics-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 16px 0 0;
+  }
+  .metric-card {
+    min-height: 190px;
+    padding: 20px;
+  }
+  .exposure-metric {
+    height: auto;
+    min-height: 190px;
+    padding: 20px;
+  }
+  .exposure-metric .metric-heading > span {
+    font-size: 20px;
+  }
+  .exposure-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 12px;
+    > span {
+      font-size: 12px;
+    }
+  }
+  .metric-card > strong,
+  .win-metric > strong,
+  .loss-metric > strong {
+    font-size: 36px;
+  }
+}

@@ -1,0 +1,2030 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en-US" datatype="plaintext" original="ng2.template">
+    <body>
+      <trans-unit id="welcomeMessage" datatype="html">
+        <source>Hi Arthur, welcome! You have 12 open tasks.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">3,4</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="15923879242511044" datatype="html">
+        <source>Search accounts</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">8,9</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">9,10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4580988005648117665" datatype="html">
+        <source>Search</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9172278391663770756" datatype="html">
+        <source>Arthur&apos;s profile</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">18,19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="profileInitials" datatype="html">
+        <source>AR</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">22,24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7636378792229629378" datatype="html">
+        <source>Primary navigation</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6570363013146073520" datatype="html">
+        <source>Dashboard</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">40,41</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">4</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5016419499983434110" datatype="html">
+        <source>Accounts</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">57,58</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6110382899579167827" datatype="html">
+        <source>Brokers</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">77,78</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.ts</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="374853214608917577" datatype="html">
+        <source>Submissions</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">94,95</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.ts</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8539325943407755549" datatype="html">
+        <source>Organizations</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">111,112</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.ts</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8348072798509355617" datatype="html">
+        <source>Dismiss notification</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.html</context>
+          <context context-type="linenumber">131,132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4915431133669985304" datatype="html">
+        <source>Profile</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/app.ts</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8204176479746810612" datatype="html">
+        <source>Active</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">3</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">91,92</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">39,40</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">42,43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6886142064637583173" datatype="html">
+        <source>Under Review</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">4</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">43,44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1859131936150262113" datatype="html">
+        <source>Inactive</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">5</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">44,45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4416413576346763682" datatype="html">
+        <source>Pending</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">6</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">92,93</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">40,41</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.ts</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="464749780222721589" datatype="html">
+        <source>Expired</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">93,94</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">41,42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5280218112746407598" datatype="html">
+        <source>New</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5145529370569420639" datatype="html">
+        <source>Pending Review</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">9</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1161299114153631702" datatype="html">
+        <source>Completed</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1780950485960518731" datatype="html">
+        <source>In Progress</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3792445020401925970" datatype="html">
+        <source>Property</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">78,79</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">261,262</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5112569267725214950" datatype="html">
+        <source>Casualty</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">79,80</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">262,263</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3043843586884565974" datatype="html">
+        <source>Workers Comp</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">76,77</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">263,264</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1238619022945527" datatype="html">
+        <source>Cyber</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">80,81</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">264,265</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4672946850283668018" datatype="html">
+        <source>Marine Cargo</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">74,75</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">265,266</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="964446415481240885" datatype="html">
+        <source>General Liability</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">75,76</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">266,267</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8040066276985556481" datatype="html">
+        <source>Umbrella</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">77,78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="48820419734405834" datatype="html">
+        <source>Mid-Market</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">51,52</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">253,254</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8041427397457443304" datatype="html">
+        <source>Enterprise</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">52,53</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">254,255</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8121827431627732455" datatype="html">
+        <source>Small Business</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">53,54</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">255,256</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8063651736083474594" datatype="html">
+        <source>High</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5982496808088686844" datatype="html">
+        <source>Medium</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="802458941707537739" datatype="html">
+        <source>Low</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="522125268073260743" datatype="html">
+        <source>Compliant</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5167241424438744825" datatype="html">
+        <source>Very Strong</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">24,25</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-metrics/account-metrics.component.html</context>
+          <context context-type="linenumber">8,9</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5537979240619532485" datatype="html">
+        <source>Strong</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/i18n/display-labels.ts</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2657043015926552641" datatype="html">
+        <source>Unknown error</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/interceptors/api.interceptor.ts</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="519189648415698619" datatype="html">
+        <source>The mock API is unavailable.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/interceptors/api.interceptor.ts</context>
+          <context context-type="linenumber">14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8167523048144181059" datatype="html">
+        <source>Request failed: <x id="PH" equiv-text="statusText"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/interceptors/api.interceptor.ts</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="960665565485640516" datatype="html">
+        <source>Something went wrong</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/services/toast.service.ts</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4648900870671159218" datatype="html">
+        <source>Success</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/services/toast.service.ts</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8027280251914442687" datatype="html">
+        <source><x id="action" equiv-text="action"/> selected (demo).</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/services/toast.service.ts</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8235184380252208310" datatype="html">
+        <source>Demo action</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/services/toast.service.ts</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7172610509240246759" datatype="html">
+        <source>Breadcrumb</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">3</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6721753342503179373" datatype="html">
+        <source>Edit policy</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">44,45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6889893433451132737" datatype="html">
+        <source>Add policy</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">46,47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7819314041543176992" datatype="html">
+        <source>Close</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1977081638228417163" datatype="html">
+        <source>Policy number</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">55,56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2558651788496245496" datatype="html">
+        <source>17030212</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="298479006213048564" datatype="html">
+        <source>Checking uniqueness...</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">57,58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9103331771665350695" datatype="html">
+        <source>Policy number is required.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">64,65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6697412737256573793" datatype="html">
+        <source>This policy number already exists.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">67,68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8423856561939859706" datatype="html">
+        <source>Line of business</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">72,73</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">259,260</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8958531078371076584" datatype="html">
+        <source>Premium</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-policy-summary/account-policy-summary.component.html</context>
+          <context context-type="linenumber">14</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5611592591303869712" datatype="html">
+        <source>Status</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">89,90</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">36,37</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">65,66</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">39,40</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">77,78</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/work-queue/work-queue.component.html</context>
+          <context context-type="linenumber">36,37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4388332723239543677" datatype="html">
+        <source>Effective</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3323137014509063489" datatype="html">
+        <source>Expiration</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2159130950882492111" datatype="html">
+        <source>Cancel</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">104,105</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">211,212</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">314,315</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">363,364</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3407061818321766940" datatype="html">
+        <source>Saving...</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">107,108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5908424453355701240" datatype="html">
+        <source>Save policy</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">109,110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7537937080369315770" datatype="html">
+        <source>Loading account...</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.html</context>
+          <context context-type="linenumber">118,120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8575322637613609911" datatype="html">
+        <source>Policy deleted.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.ts</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5677240557604470210" datatype="html">
+        <source>Could not delete policy.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.ts</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4895412682733407077" datatype="html">
+        <source>Could not load policies. Please try again.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.ts</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1265625468259796497" datatype="html">
+        <source>Policy updated.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.ts</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3704434829851974191" datatype="html">
+        <source>Policy added.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.ts</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7711752782593318574" datatype="html">
+        <source>Could not save policy. Changes were rolled back.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/account.component.ts</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6915429060840718325" datatype="html">
+        <source>Communication</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-communication/account-communication.component.html</context>
+          <context context-type="linenumber">3,4</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">13,14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4911843450729688319" datatype="html">
+        <source>Recent</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-communication/account-communication.component.html</context>
+          <context context-type="linenumber">5,6</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4087415243688428109" datatype="html">
+        <source>Replies</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-communication/account-communication.component.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-communication/account-communication.component.ts</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1827976447894928815" datatype="html">
+        <source>Account update</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-communication/account-communication.component.html</context>
+          <context context-type="linenumber">24,25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1349920970794534452" datatype="html">
+        <source>Reply to message</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-communication/account-communication.component.html</context>
+          <context context-type="linenumber">27,28</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-communication/account-communication.component.ts</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4502286564339177240" datatype="html">
+        <source>Reply</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-communication/account-communication.component.html</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6945576233669684943" datatype="html">
+        <source>No account communications are available.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-communication/account-communication.component.html</context>
+          <context context-type="linenumber">36,38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5571569370552660980" datatype="html">
+        <source>Recent messages</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-communication/account-communication.component.ts</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4081145736011255323" datatype="html">
+        <source>Open <x id="file" equiv-text="file"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-communication/account-communication.component.ts</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3362041682064186624" datatype="html">
+        <source>Account Details</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">2,3</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3779777920323482674" datatype="html">
+        <source>Account detail sections</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">4</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4124125807717590074" datatype="html">
+        <source>DECISION SUPPORT<x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;nav-count&quot;&gt;"/>4<x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">5,6</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1823742353466618362" datatype="html">
+        <source>Winnability</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">17,18</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-metrics/account-metrics.component.html</context>
+          <context context-type="linenumber">6</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">79,80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3370021269046369553" datatype="html">
+        <source>Risk Assessment</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">7,8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2365749047922397343" datatype="html">
+        <source>Documents and Compliance</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">8,9</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7770938172001698642" datatype="html">
+        <source>Policy Analysis</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">9,10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6214351257239379765" datatype="html">
+        <source>RISK ASSESSMENT<x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;nav-count&quot;&gt;"/>6<x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">10,11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1505477933019348324" datatype="html">
+        <source>Risk factors</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">11,12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2058696690279630734" datatype="html">
+        <source>DOCUMENTS AND COMPLIANCE<x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;nav-count&quot;&gt;"/>2<x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">12,13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="690359034997287618" datatype="html">
+        <source>Overall Score</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">22,23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7343993372004985093" datatype="html">
+        <source>Historical trend</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">28,29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9120809714065949497" datatype="html">
+        <source>Chart date range</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1934778460880969023" datatype="html">
+        <source>Written premium trend</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">49,50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1172866303261737245" datatype="html">
+        <source>Position</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">96,97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4403468413851522854" datatype="html">
+        <source>Increasing Winnability</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">104,105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2408553008377709376" datatype="html">
+        <source>No positive factors have been recorded.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">114,115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3804941880784415542" datatype="html">
+        <source>Decreasing Winnability</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">118,119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5236314073984521092" datatype="html">
+        <source>No risk factors have been recorded.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">128,129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5301172044043820912" datatype="html">
+        <source>✧ AI-Powered Recommendations</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">134,135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4004222038543380064" datatype="html">
+        <source>Recommended next steps to strengthen this account&apos;s renewal position.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">135,136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="231679111972850796" datatype="html">
+        <source>Added</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">149,150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4391289919356861627" datatype="html">
+        <source>Apply</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">151,152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6683037394624434977" datatype="html">
+        <source>No recommendations are available.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.html</context>
+          <context context-type="linenumber">156,157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3173372237026800558" datatype="html">
+        <source>Recommendation added to the account follow-up list.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.ts</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2047113343796547471" datatype="html">
+        <source><x id="score" equiv-text="this.formatting.percent(value)"/> · Very Strong</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.ts</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6064278988951513593" datatype="html">
+        <source><x id="month" equiv-text="this.formatting.month(point.period)"/> <x id="year" equiv-text="point.period.slice(0, 4)"/>: <x id="premium" equiv-text="this.formatting.currency(point.premium)"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.ts</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1766992674852794551" datatype="html">
+        <source>Monthly written premium for <x id="account" equiv-text="accountName"/>. Select a point to inspect its value.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.ts</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4768146481585959791" datatype="html">
+        <source><x id="premium" equiv-text="this.formatting.currency(point.premium)"/> · <x id="month" equiv-text="this.formatting.month(point.period)"/> <x id="year" equiv-text="point.period.slice(0, 4)"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.ts</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4938013581898595541" datatype="html">
+        <source>Top <x id="percent" equiv-text="this.formatting.percent(value)"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.ts</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="222112578640511676" datatype="html">
+        <source>Peer group · <x id="segment" equiv-text="this.segmentLabel(segment)"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-details/account-details.component.ts</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5920321994595071791" datatype="html">
+        <source>Performance Metrics</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-metrics/account-metrics.component.html</context>
+          <context context-type="linenumber">2,3</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="48622586718017202" datatype="html">
+        <source>See all factors ›</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-metrics/account-metrics.component.html</context>
+          <context context-type="linenumber">9,10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3038543354671847137" datatype="html">
+        <source>Loss Ratio</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-metrics/account-metrics.component.html</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6197467878620206561" datatype="html">
+        <source>vs 45% target</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-metrics/account-metrics.component.html</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7512913908573919402" datatype="html">
+        <source>View history ›</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-metrics/account-metrics.component.html</context>
+          <context context-type="linenumber">17,18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2236841184744753378" datatype="html">
+        <source>Premium Growth</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-metrics/account-metrics.component.html</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6340555042636317308" datatype="html">
+        <source>YoY increase</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-metrics/account-metrics.component.html</context>
+          <context context-type="linenumber">21,22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3539535910408838143" datatype="html">
+        <source>View details ›</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-metrics/account-metrics.component.html</context>
+          <context context-type="linenumber">25,26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="100035107935782134" datatype="html">
+        <source>Exposure Distribution</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-metrics/account-metrics.component.html</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="865179374796890054" datatype="html">
+        <source>No exposure data yet.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-metrics/account-metrics.component.html</context>
+          <context context-type="linenumber">48,49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="754783410402953696" datatype="html">
+        <source><x id="percent" equiv-text="this.formatting.percent(value)"/> loss ratio</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-metrics/account-metrics.component.ts</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-overview/account-overview.component.ts</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="673429406452089710" datatype="html">
+        <source><x id="amount" equiv-text="this.formatting.currency(value)"/> written premium</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-metrics/account-metrics.component.ts</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6723143698763471" datatype="html">
+        <source><x id="line" equiv-text="line"/> exposure</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-metrics/account-metrics.component.ts</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4386920621005005841" datatype="html">
+        <source>Existing account</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-overview/account-overview.component.html</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5380654789443525582" datatype="html">
+        <source>Broker</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-overview/account-overview.component.html</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">69,70</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">270,271</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4743756019392240592" datatype="html">
+        <source>Underwriter</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-overview/account-overview.component.html</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="149222574787889018" datatype="html">
+        <source>HubHealth Attention</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-overview/account-overview.component.html</context>
+          <context context-type="linenumber">26,27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3754546754032792105" datatype="html">
+        <source>Account items that need attention</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-overview/account-overview.component.html</context>
+          <context context-type="linenumber">27,28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2776617638046368313" datatype="html">
+        <source>View details</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-overview/account-overview.component.html</context>
+          <context context-type="linenumber">34,35</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-overview/account-overview.component.html</context>
+          <context context-type="linenumber">39,40</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-overview/account-overview.component.html</context>
+          <context context-type="linenumber">44,45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3274198389128314345" datatype="html">
+        <source>Renewal review</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-overview/account-overview.component.ts</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3751691535840308822" datatype="html">
+        <source>Account review</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-overview/account-overview.component.ts</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="841993993844714595" datatype="html">
+        <source>Loss control required</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-overview/account-overview.component.ts</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7610919587793929019" datatype="html">
+        <source>Loss control clear</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-overview/account-overview.component.ts</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2916788826416382763" datatype="html">
+        <source>Compliance current</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-overview/account-overview.component.ts</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="873398031636982747" datatype="html">
+        <source>Compliance review</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-overview/account-overview.component.ts</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4551581141684694255" datatype="html">
+        <source>Policies</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-policy-summary/account-policy-summary.component.html</context>
+          <context context-type="linenumber">3,4</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">3,4</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7036924106874260660" datatype="html">
+        <source>+ Add policy</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-policy-summary/account-policy-summary.component.html</context>
+          <context context-type="linenumber">4,5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8653185753250187137" datatype="html">
+        <source>No policies are attached to this account.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-policy-summary/account-policy-summary.component.html</context>
+          <context context-type="linenumber">19,20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5020145734761642513" datatype="html">
+        <source>Account Status</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-status/account-status.component.html</context>
+          <context context-type="linenumber">3,4</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2984344073432499876" datatype="html">
+        <source>Account lifecycle</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-status/account-status.component.html</context>
+          <context context-type="linenumber">5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1538982984732062734" datatype="html">
+        <source>Compliance &amp; Documentation</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-status/account-status.component.html</context>
+          <context context-type="linenumber">20,21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7898154360197760253" datatype="html">
+        <source>See details ›</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-status/account-status.component.html</context>
+          <context context-type="linenumber">21,22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1612722476211621614" datatype="html">
+        <source>Submitted</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-status/account-status.component.ts</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7430680760319628492" datatype="html">
+        <source>Review</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-status/account-status.component.ts</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1103299628984958400" datatype="html">
+        <source>Quote</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-status/account-status.component.ts</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3934031011831657131" datatype="html">
+        <source>Bind</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-status/account-status.component.ts</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5833626790712999947" datatype="html">
+        <source>Issue</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-status/account-status.component.ts</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6036999295637245636" datatype="html">
+        <source>Renew</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-status/account-status.component.ts</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9116758237488222975" datatype="html">
+        <source>KYC verification</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-status/account-status.component.ts</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2241950233673961410" datatype="html">
+        <source>Required documentation</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-status/account-status.component.ts</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4454513656471570894" datatype="html">
+        <source>Regulatory approval</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-status/account-status.component.ts</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7331107728160530533" datatype="html">
+        <source>Financial verification</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/account-status/account-status.component.ts</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4159509656323100601" datatype="html">
+        <source>Search policies</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">8,9</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8829497237648100098" datatype="html">
+        <source>Filter</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8623978917681527907" datatype="html">
+        <source>Group</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1616102757855967475" datatype="html">
+        <source>All</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">38,39</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">47,48</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">41,42</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">50,51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8543119714580512727" datatype="html">
+        <source>Line</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">45,46</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">62,63</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">68,69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1678454094622526041" datatype="html">
+        <source>Loading policies...</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">56,57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6768536662503749201" datatype="html">
+        <source>Eff. date</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">63,64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1002008779906499459" datatype="html">
+        <source>Exp. date</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">64,65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8944731184122296399" datatype="html">
+        <source>Expiring tech</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">66,67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8711249587905160340" datatype="html">
+        <source>Expiring premium</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">67,68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3607403684800435150" datatype="html">
+        <source>Renewal to tech</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">68,69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1369985233181600576" datatype="html">
+        <source>Renewal tech</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">69,70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1720829674459129877" datatype="html">
+        <source>Renewal premium</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">70,71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6541254647666862419" datatype="html">
+        <source>Rate change</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">71,72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="204091732259808204" datatype="html">
+        <source>Loss ratio</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">72,73</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">75,76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3193976279273491157" datatype="html">
+        <source>Actions</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1765891579592876147" datatype="html">
+        <source>Actions for <x id="INTERPOLATION" equiv-text="{{ policy.policyNo }}"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7585826646011739428" datatype="html">
+        <source>Edit</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">126,127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7022070615528435141" datatype="html">
+        <source>Delete</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3629960544875360046" datatype="html">
+        <source>Previous page</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">166,167</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">168,169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3337301694210287595" datatype="html">
+        <source>Next page</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">184,185</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">186,187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1803217558110934736" datatype="html">
+        <source>No matching policies</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">193,194</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4180691801832833462" datatype="html">
+        <source>Change the filters or search term.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">194,195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4420780535775562254" datatype="html">
+        <source>Delete policy?</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">208,209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6046455881890537870" datatype="html">
+        <source>Delete policy</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.html</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6811901802533648897" datatype="html">
+        <source>N/A</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.ts</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.ts</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5754201408355941347" datatype="html">
+        <source>Total (<x id="count" equiv-text="count"/>)</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.ts</context>
+          <context context-type="linenumber">157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="831089701465285029" datatype="html">
+        <source>Delete <x id="policy" equiv-text="policyNo"/> from this account?</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/account/components/policies-block/policies-block.component.ts</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5292065888505514500" datatype="html">
+        <source>My Accounts</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">7,8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5146398958364876914" datatype="html">
+        <source>Sort</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">24,25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6799100510859128418" datatype="html">
+        <source>+ New</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">33,34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4495620181723937744" datatype="html">
+        <source>Segment</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">48,49</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">251,252</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4602616557055928790" datatype="html">
+        <source>Loading accounts...</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">59,60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9084760326438843390" datatype="html">
+        <source>Account name / type</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">66,67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6229286681996250096" datatype="html">
+        <source>Renewal date</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">71,72</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">284,285</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8295913450477380859" datatype="html">
+        <source>Rated premium</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">74,75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6371182015662108443" datatype="html">
+        <source>Appetite</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">76,77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2020979533566861335" datatype="html">
+        <source>Triage</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">78,79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4465248771892776816" datatype="html">
+        <source>Winnability: <x id="INTERPOLATION" equiv-text="{{ winnabilityLabel(account.winnability) }}"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">123,124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4171238800528972638" datatype="html">
+        <source>More actions for <x id="INTERPOLATION" equiv-text="{{ account.name }}"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">136,137</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/work-queue/work-queue.component.html</context>
+          <context context-type="linenumber">66,67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7662015208795302518" datatype="html">
+        <source>Delete account</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">374,375</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3873558504500499845" datatype="html">
+        <source>No accounts found</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">195,196</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6255627969656248987" datatype="html">
+        <source>Try changing the selected filters.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">196,197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5907476126990913307" datatype="html">
+        <source>Create account</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">216,217</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">320,321</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="810209071399855207" datatype="html">
+        <source>New accounts start in Under Review.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">217,218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6398969587818603892" datatype="html">
+        <source>Close dialog</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">221,222</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">345,346</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8192419514129699261" datatype="html">
+        <source>Account name</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">237,238</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3802843935592540034" datatype="html">
+        <source>Account name is required.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">242,243</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4024606565136616917" datatype="html">
+        <source>Enter at least 2 characters.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">247,248</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8793839872294443869" datatype="html">
+        <source>Broker is required.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">273,274</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3908083542172712051" datatype="html">
+        <source>Account owner</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">277,278</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1985679427314991005" datatype="html">
+        <source>Account owner is required.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">280,281</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1449921645734813523" datatype="html">
+        <source>Renewal date is required.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">289,290</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1408446291905614858" datatype="html">
+        <source>Annual premium</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">293,294</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1216669003350054648" datatype="html">
+        <source>Enter a premium greater than zero.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">296,297</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6304432362546770951" datatype="html">
+        <source>Address</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">300,301</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4588590290359822685" datatype="html">
+        <source>Address is required.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">303,304</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4392937809790226797" datatype="html">
+        <source>Creating...</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">318,319</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="345359488993880932" datatype="html">
+        <source>Delete account?</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">340,341</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="472895619516205802" datatype="html">
+        <source>This action cannot be undone.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">341,342</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8687947392811862262" datatype="html">
+        <source>Deleting...</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.html</context>
+          <context context-type="linenumber">372,373</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7843728034736437483" datatype="html">
+        <source>Could not load accounts. Please try again.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.ts</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8994618156035316071" datatype="html">
+        <source><x id="name" equiv-text="created.name"/> was added to My Accounts.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.ts</context>
+          <context context-type="linenumber">188</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8386135190622030784" datatype="html">
+        <source>Could not create account. Please try again.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.ts</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1614018444659605197" datatype="html">
+        <source><x id="name" equiv-text="account.name"/> was deleted.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.ts</context>
+          <context context-type="linenumber">236</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4072910730060861007" datatype="html">
+        <source>Could not delete <x id="name" equiv-text="account.name"/>. Please try again.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.ts</context>
+          <context context-type="linenumber">240</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9144843483263955275" datatype="html">
+        <source><x id="count" equiv-text="count"/> accounts</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.ts</context>
+          <context context-type="linenumber">246</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6220648527605492452" datatype="html">
+        <source>Delete <x id="account" equiv-text="accountName"/> from My Accounts?</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/accounts-block/accounts-block.component.ts</context>
+          <context context-type="linenumber">249</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3079810871386994226" datatype="html">
+        <source>Market intelligence</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/market-intelligence/market-intelligence.component.html</context>
+          <context context-type="linenumber">2</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4781364414297514051" datatype="html">
+        <source>Portfolio goals</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/portfolio-goals/portfolio-goals.component.html</context>
+          <context context-type="linenumber">2</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3057696063185063581" datatype="html">
+        <source><x id="actual" equiv-text="goal.actualLabel"/> of <x id="target" equiv-text="goal.targetLabel"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/portfolio-goals/portfolio-goals.component.ts</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2955614842003365296" datatype="html">
+        <source><x id="goal" equiv-text="goal.name"/> <x id="actual" equiv-text="goal.actualLabel"/>, <x id="target" equiv-text="goal.targetLabel"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/portfolio-goals/portfolio-goals.component.ts</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4992070016855324399" datatype="html">
+        <source>Quick actions</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/quick-actions/quick-actions.component.html</context>
+          <context context-type="linenumber">2</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6630090366753571288" datatype="html">
+        <source>New Submission</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/quick-actions/quick-actions.component.html</context>
+          <context context-type="linenumber">4,5</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/quick-actions/quick-actions.component.ts</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3778605218203102102" datatype="html">
+        <source>Quote Builder</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/quick-actions/quick-actions.component.html</context>
+          <context context-type="linenumber">7,8</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/quick-actions/quick-actions.component.ts</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2025656328565719144" datatype="html">
+        <source>Risk Models</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/quick-actions/quick-actions.component.html</context>
+          <context context-type="linenumber">10,11</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/quick-actions/quick-actions.component.ts</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7208008458746506194" datatype="html">
+        <source>Documents Upload</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/quick-actions/quick-actions.component.html</context>
+          <context context-type="linenumber">13,14</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/quick-actions/quick-actions.component.ts</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2369127536734895885" datatype="html">
+        <source>Work Queue</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/work-queue/work-queue.component.html</context>
+          <context context-type="linenumber">2</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1199901683299091015" datatype="html">
+        <source>Work queue</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/work-queue/work-queue.component.html</context>
+          <context context-type="linenumber">3</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5550068636421000020" datatype="html">
+        <source>Originator</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/work-queue/work-queue.component.html</context>
+          <context context-type="linenumber">33,34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="24939271525348377" datatype="html">
+        <source>Client / Line</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/work-queue/work-queue.component.html</context>
+          <context context-type="linenumber">34,35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8650499415827640724" datatype="html">
+        <source>Type</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/work-queue/work-queue.component.html</context>
+          <context context-type="linenumber">35,36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4207916966377787111" datatype="html">
+        <source>Created</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/work-queue/work-queue.component.html</context>
+          <context context-type="linenumber">37,38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6969715387499038183" datatype="html">
+        <source>There are no items in this queue.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/work-queue/work-queue.component.html</context>
+          <context context-type="linenumber">76,77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1366434322649717683" datatype="html">
+        <source>Assigned to me (<x id="count" equiv-text="count"/>)</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/work-queue/work-queue.component.ts</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4737619611668937963" datatype="html">
+        <source>Pending Review (<x id="count" equiv-text="count"/>)</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/work-queue/work-queue.component.ts</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9186752425734221017" datatype="html">
+        <source>Referrals (<x id="count" equiv-text="count"/>)</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/work-queue/work-queue.component.ts</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="718424979991791496" datatype="html">
+        <source>More actions for <x id="account" equiv-text="account"/></source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/components/work-queue/work-queue.component.ts</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3433987949105531614" datatype="html">
+        <source>Loading dashboard</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/dashboard.component.html</context>
+          <context context-type="linenumber">3</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4512517927680110687" datatype="html">
+        <source>Could not load dashboard data. Please try again.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/dashboard/dashboard.component.ts</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

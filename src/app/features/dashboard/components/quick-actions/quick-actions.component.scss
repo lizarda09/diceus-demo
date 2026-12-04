@@ -1,0 +1,38 @@
+:host {
+  display: block;
+}
+.card {
+  min-width: 0;
+  padding-bottom: 6px;
+  background: #1e2233;
+  border: 1px solid #313b54;
+  border-radius: 12px;
+}
+.card-header {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  h2 {
+    margin: 0;
+    color: #e5e7eb;
+    font-size: 15px;
+    font-weight: 500;
+  }
+}
+button {
+  display: block;
+  width: calc(100% - 24px);
+  height: 32px;
+  margin: 0 12px 6px;
+  border: 0;
+  border-radius: 20px;
+  background: #3b82f6;
+  color: white;
+  font-size: 11px;
+  cursor: pointer;
+  &:hover {
+    background: #1e40af;
+  }
+}

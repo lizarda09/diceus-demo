@@ -1,0 +1,82 @@
+<section class="card">
+  <div class="card-header"><h2 i18n>Work Queue</h2></div>
+  <div class="queue-tabs" role="tablist" aria-label="Work queue" i18n-aria-label>
+    <button
+      role="tab"
+      [attr.aria-selected]="activeTab() === 'Assigned'"
+      [class.selected]="activeTab() === 'Assigned'"
+      (click)="setActiveTab('Assigned')"
+    >
+      {{ tabLabel('Assigned') }}
+    </button>
+    <button
+      role="tab"
+      [attr.aria-selected]="activeTab() === 'Pending'"
+      [class.selected]="activeTab() === 'Pending'"
+      (click)="setActiveTab('Pending')"
+    >
+      {{ tabLabel('Pending') }}
+    </button>
+    <button
+      role="tab"
+      [attr.aria-selected]="activeTab() === 'Referral'"
+      [class.selected]="activeTab() === 'Referral'"
+      (click)="setActiveTab('Referral')"
+    >
+      {{ tabLabel('Referral') }}
+    </button>
+  </div>
+  <div class="work-table-wrap">
+    <table class="work-table">
+      <thead>
+        <tr>
+          <th i18n>Originator</th>
+          <th i18n>Client / Line</th>
+          <th i18n>Type</th>
+          <th i18n>Status</th>
+          <th i18n>Created</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (item of visibleItems(); track item.id) {
+          <tr>
+            <td>
+              <span class="originator">
+                <span class="initial">{{ item.initial }}</span>{{ item.originator }}
+              </span>
+            </td>
+            <td>
+              <strong>{{ item.account }}</strong><small>{{ item.line }}</small>
+            </td>
+            <td>{{ item.type }}</td>
+            <td>
+              <span
+                class="status-indicator"
+                [class.pending]="item.status === 'Pending Review'"
+                [class.completed]="item.status === 'Completed'"
+                ><i></i>{{ statusLabel(item.status) }}</span
+              >
+            </td>
+            <td>{{ formatting.date(item.createdAt) }}</td>
+            <td>
+              <button
+                class="more-button"
+                type="button"
+                aria-label="More actions for {{ item.account }}"
+                i18n-aria-label
+                (click)="notifyItemActions(item.account)"
+              >
+                ⋮
+              </button>
+            </td>
+          </tr>
+        } @empty {
+          <tr>
+            <td class="empty-queue" colspan="6" i18n>There are no items in this queue.</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</section>

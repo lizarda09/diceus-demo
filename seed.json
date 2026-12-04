@@ -1,0 +1,507 @@
+{
+  "accounts": [
+    {
+      "id": 101,
+      "name": "Acme GmbH",
+      "status": "Active",
+      "segment": "Mid-Market",
+      "owner": "Jane Doe",
+      "lineOfBusiness": "Property",
+      "premium": 425000,
+      "ratedPremium": 455000,
+      "renewalDate": "2025-09-30",
+      "riskScore": 68,
+      "lossRatio": 25,
+      "appetite": "High",
+      "triage": 180,
+      "winnability": 82,
+      "premiumGrowth": 12.4,
+      "broker": "Marsh McLennan",
+      "underwriter": "Jane Doe",
+      "existingAccountNo": "54383",
+      "compliance": "Compliant",
+      "address": "123 Main Street, Berlin, Germany"
+    },
+    {
+      "id": 102,
+      "name": "Globex Corporation",
+      "status": "Under Review",
+      "segment": "Enterprise",
+      "owner": "Michael Chen",
+      "lineOfBusiness": "Casualty",
+      "premium": 810000,
+      "ratedPremium": 920000,
+      "renewalDate": "2025-10-14",
+      "riskScore": 74,
+      "lossRatio": 38,
+      "appetite": "Medium",
+      "triage": 165,
+      "winnability": 67,
+      "premiumGrowth": 9.2,
+      "broker": "Aon Risk",
+      "underwriter": "Michael Chen",
+      "existingAccountNo": "77812",
+      "compliance": "Pending",
+      "address": "45 Market Avenue, London, UK"
+    },
+    {
+      "id": 103,
+      "name": "Initech Industries",
+      "status": "Inactive",
+      "segment": "Small Business",
+      "owner": "Robert Fox",
+      "lineOfBusiness": "Workers Comp",
+      "premium": 175000,
+      "ratedPremium": 205000,
+      "renewalDate": "2025-11-02",
+      "riskScore": 42,
+      "lossRatio": 63,
+      "appetite": "Cautious",
+      "triage": 158,
+      "winnability": 52,
+      "premiumGrowth": 4.8,
+      "broker": "Willis Towers",
+      "underwriter": "Robert Fox",
+      "existingAccountNo": "31407",
+      "compliance": "Compliant",
+      "address": "77 Oak Road, Paris, France"
+    },
+    {
+      "id": 104,
+      "name": "Umbrella Group",
+      "status": "Active",
+      "segment": "Enterprise",
+      "owner": "Jane Doe",
+      "lineOfBusiness": "Cyber",
+      "premium": 620000,
+      "ratedPremium": 700000,
+      "renewalDate": "2025-12-01",
+      "riskScore": 81,
+      "lossRatio": 52,
+      "appetite": "Medium",
+      "triage": 152,
+      "winnability": 73,
+      "premiumGrowth": 7.6,
+      "broker": "Aon Risk",
+      "underwriter": "Jane Doe",
+      "existingAccountNo": "99026",
+      "compliance": "Review Needed",
+      "address": "10 Harbor Street, Madrid, Spain"
+    }
+  ],
+  "policies": [
+    {
+      "id": 5001,
+      "accountId": 101,
+      "policyNo": "17030212",
+      "lob": "Marine Cargo",
+      "premium": 625007,
+      "status": "Active",
+      "effective": "2026-06-30",
+      "expiration": "2027-06-30",
+      "expiringTech": 587500,
+      "expiringPremium": 605000,
+      "renewalToTech": 610000,
+      "renewalTech": 620000,
+      "renewalPremium": 625000,
+      "rateChange": 3.3,
+      "lossRatio": 22
+    },
+    {
+      "id": 5002,
+      "accountId": 101,
+      "policyNo": "4631092",
+      "lob": "General Liability",
+      "premium": 175000,
+      "status": "Active",
+      "effective": "2026-06-30",
+      "expiration": "2027-06-30",
+      "expiringTech": 160000,
+      "expiringPremium": 165000,
+      "renewalToTech": 170000,
+      "renewalTech": 172500,
+      "renewalPremium": 175000,
+      "rateChange": 6.1,
+      "lossRatio": 55
+    },
+    {
+      "id": 5003,
+      "accountId": 101,
+      "policyNo": "9182371",
+      "lob": "Workers Comp",
+      "premium": 75000,
+      "status": "Pending",
+      "effective": "",
+      "expiration": "",
+      "expiringTech": 0,
+      "expiringPremium": 0,
+      "renewalToTech": 73500,
+      "renewalTech": 75000,
+      "renewalPremium": 75000,
+      "rateChange": null,
+      "lossRatio": null
+    },
+    {
+      "id": 5005,
+      "accountId": 101,
+      "policyNo": "5274936",
+      "lob": "Umbrella",
+      "premium": 275000,
+      "status": "Active",
+      "effective": "2026-03-13",
+      "expiration": "2027-03-13",
+      "expiringTech": 245000,
+      "expiringPremium": 250000,
+      "renewalToTech": 267500,
+      "renewalTech": 270000,
+      "renewalPremium": 275000,
+      "rateChange": 10,
+      "lossRatio": 78
+    },
+    {
+      "id": 5004,
+      "accountId": 102,
+      "policyNo": "PL-2025-0004",
+      "lob": "Casualty",
+      "premium": 46000,
+      "status": "Active",
+      "effective": "2025-08-01",
+      "expiration": "2026-07-31"
+    }
+  ],
+  "workQueue": [
+    {
+      "id": 1,
+      "originator": "Sam Masters",
+      "type": "Underwriter Referral",
+      "line": "Cyber Liability",
+      "account": "Acme GmbH",
+      "createdAt": "2025-09-16",
+      "initial": "SM",
+      "status": "New",
+      "queueGroup": "Assigned"
+    },
+    {
+      "id": 2,
+      "originator": "Annalise Willis",
+      "type": "Underwriter Referral",
+      "line": "Marine Cargo",
+      "account": "Globex Corporation",
+      "createdAt": "2025-09-20",
+      "initial": "AW",
+      "status": "New",
+      "queueGroup": "Assigned"
+    },
+    {
+      "id": 3,
+      "originator": "Patrick Devenport",
+      "type": "Loss Control Request",
+      "line": "Environmental",
+      "account": "Initech Industries",
+      "createdAt": "2025-09-16",
+      "initial": "PD",
+      "status": "New",
+      "queueGroup": "Referral"
+    },
+    {
+      "id": 4,
+      "originator": "Ana Killian",
+      "type": "Underwriter Referral",
+      "line": "D&O Liability",
+      "account": "Umbrella Group",
+      "createdAt": "2025-09-22",
+      "initial": "AK",
+      "status": "Pending Review",
+      "queueGroup": "Pending"
+    },
+    {
+      "id": 5,
+      "originator": "Ana Killian",
+      "type": "Email",
+      "line": "Medical Malpractice",
+      "account": "Globex Corporation",
+      "createdAt": "2025-09-28",
+      "initial": "AK",
+      "status": "Completed",
+      "queueGroup": "Assigned"
+    },
+    {
+      "id": 6,
+      "originator": "Me",
+      "type": "Email",
+      "line": "Product Liability",
+      "account": "Acme GmbH",
+      "createdAt": "2025-09-20",
+      "initial": "JD",
+      "status": "Completed",
+      "queueGroup": "Assigned"
+    },
+    {
+      "id": 7,
+      "originator": "Sam Masters",
+      "type": "Renewal Review",
+      "line": "Property",
+      "account": "Initech Industries",
+      "createdAt": "2025-09-24",
+      "initial": "SM",
+      "status": "In Progress",
+      "queueGroup": "Assigned"
+    },
+    {
+      "id": 8,
+      "originator": "Annalise Willis",
+      "type": "Coverage Review",
+      "line": "Medical Malpractice",
+      "account": "Globex Corporation",
+      "createdAt": "2025-09-29",
+      "initial": "AW",
+      "status": "New",
+      "queueGroup": "Assigned"
+    }
+  ],
+  "news": [
+    {
+      "id": 1,
+      "title": "Reinsurance rates trend up",
+      "source": "MarketWatch",
+      "publishedAt": "2025-08-31T10:00:00Z",
+      "category": "Market"
+    },
+    {
+      "id": 2,
+      "title": "Cyber capacity expands in EMEA",
+      "source": "Insurance Journal",
+      "publishedAt": "2025-08-30T15:30:00Z",
+      "category": "Cyber"
+    },
+    {
+      "id": 3,
+      "title": "Property catastrophe outlook improves",
+      "source": "Risk & Reinsurance",
+      "publishedAt": "2025-08-29T09:00:00Z",
+      "category": "Property"
+    }
+  ],
+  "portfolioGoals": [
+    {
+      "name": "Portfolio loss ratio target",
+      "kind": "loss-ratio",
+      "target": 55,
+      "actual": 48.2,
+      "progress": 48.2,
+      "targetPosition": 54,
+      "actualPosition": 36,
+      "targetLabel": "TG: 55%",
+      "actualLabel": "48.2%",
+      "resultLabel": "-6.8% (GOOD)"
+    },
+    {
+      "name": "Renewal retention",
+      "kind": "retention",
+      "target": 90,
+      "actual": 88,
+      "progress": 88,
+      "targetPosition": 55,
+      "actualPosition": 59,
+      "targetLabel": "TG: 85-90%",
+      "actualLabel": "88%",
+      "resultLabel": "ON TARGET"
+    },
+    {
+      "name": "New business target",
+      "kind": "financial",
+      "target": 12,
+      "actual": 8.1,
+      "progress": 68,
+      "targetLabel": "$12M",
+      "actualLabel": "$8.1M",
+      "resultLabel": "67%"
+    },
+    {
+      "name": "Annual GWP target",
+      "kind": "financial",
+      "target": 42,
+      "actual": 28.4,
+      "progress": 68,
+      "targetLabel": "$42M",
+      "actualLabel": "$28.4M",
+      "resultLabel": "68%"
+    }
+  ],
+  "performance": [
+    {
+      "accountId": 101,
+      "period": "2025-01",
+      "premium": 348000
+    },
+    {
+      "accountId": 101,
+      "period": "2025-02",
+      "premium": 356000
+    },
+    {
+      "accountId": 101,
+      "period": "2025-03",
+      "premium": 352000
+    },
+    {
+      "accountId": 101,
+      "period": "2025-04",
+      "premium": 371000
+    },
+    {
+      "accountId": 101,
+      "period": "2025-05",
+      "premium": 378000
+    },
+    {
+      "accountId": 101,
+      "period": "2025-06",
+      "premium": 389000
+    },
+    {
+      "accountId": 101,
+      "period": "2025-07",
+      "premium": 394000
+    },
+    {
+      "accountId": 101,
+      "period": "2025-08",
+      "premium": 425000
+    },
+    {
+      "accountId": 102,
+      "period": "2025-01",
+      "premium": 745000
+    },
+    {
+      "accountId": 102,
+      "period": "2025-02",
+      "premium": 752000
+    },
+    {
+      "accountId": 102,
+      "period": "2025-03",
+      "premium": 771000
+    },
+    {
+      "accountId": 102,
+      "period": "2025-04",
+      "premium": 778000
+    },
+    {
+      "accountId": 102,
+      "period": "2025-05",
+      "premium": 792000
+    },
+    {
+      "accountId": 102,
+      "period": "2025-06",
+      "premium": 810000
+    }
+  ],
+  "recommendations": [
+    {
+      "id": 1,
+      "accountId": 101,
+      "kind": "strength",
+      "title": "Strong renewal history",
+      "detail": "Three consecutive renewals with no coverage gaps.",
+      "impact": "+20%"
+    },
+    {
+      "id": 2,
+      "accountId": 101,
+      "kind": "strength",
+      "title": "Loss ratio below target",
+      "detail": "Current loss ratio is 25% against a 45% target.",
+      "impact": "+14%"
+    },
+    {
+      "id": 3,
+      "accountId": 101,
+      "kind": "strength",
+      "title": "Multi-line opportunity",
+      "detail": "Bundling cyber coverage could strengthen the offer.",
+      "impact": "+12%"
+    },
+    {
+      "id": 4,
+      "accountId": 101,
+      "kind": "risk",
+      "title": "Premium pricing",
+      "detail": "Premium is above the preferred price range.",
+      "impact": "-8%"
+    },
+    {
+      "id": 5,
+      "accountId": 101,
+      "kind": "risk",
+      "title": "Market competition",
+      "detail": "Two competing carriers are active in this segment.",
+      "impact": "-5%"
+    },
+    {
+      "id": 6,
+      "accountId": 101,
+      "kind": "action",
+      "title": "Bundle cyber coverage",
+      "detail": "Offer a combined property and cyber package.",
+      "impact": "Recommended"
+    },
+    {
+      "id": 7,
+      "accountId": 101,
+      "kind": "action",
+      "title": "Schedule broker follow-up",
+      "detail": "Review updated exposure details ahead of renewal.",
+      "impact": "Recommended"
+    },
+    {
+      "id": 8,
+      "accountId": 102,
+      "kind": "strength",
+      "title": "Stable account growth",
+      "detail": "Premium has grown steadily over the last six months.",
+      "impact": "+15%"
+    },
+    {
+      "id": 9,
+      "accountId": 102,
+      "kind": "risk",
+      "title": "Pending compliance review",
+      "detail": "Documentation review is still in progress.",
+      "impact": "-10%"
+    },
+    {
+      "id": 10,
+      "accountId": 102,
+      "kind": "action",
+      "title": "Complete compliance review",
+      "detail": "Collect the remaining compliance documents.",
+      "impact": "Recommended"
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "accountId": 101,
+      "author": "Jane Doe",
+      "initial": "JD",
+      "time": "Today, 10:32 AM",
+      "text": "Shared the updated exposure schedule. Please review before the renewal call.",
+      "attachments": [
+        "Acme_Exposure_Schedule.pdf"
+      ]
+    },
+    {
+      "id": 2,
+      "accountId": 101,
+      "author": "Robert Smith",
+      "initial": "RS",
+      "time": "Yesterday, 4:18 PM",
+      "text": "Confirmed that the property values have been audited and are ready for underwriting.",
+      "attachments": []
+    }
+  ]
+}

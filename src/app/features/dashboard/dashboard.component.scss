@@ -1,0 +1,92 @@
+:host {
+  display: block;
+}
+.dashboard-page {
+  max-width: 1710px;
+  margin: 0 auto;
+  padding: 42px 36px 64px;
+}
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 3.63fr) minmax(230px, 1fr) minmax(270px, 1fr);
+  gap: 14px;
+  align-items: stretch;
+}
+.card {
+  min-width: 0;
+  background: #1e2233;
+  border: 1px solid #313b54;
+  border-radius: 12px;
+}
+.work-card {
+  grid-column: 1;
+}
+.goals-card {
+  grid-column: 2;
+}
+.right-stack {
+  grid-column: 3;
+  display: grid;
+  grid-template-rows: auto auto;
+  align-content: start;
+  gap: 12px;
+}
+.accounts-card {
+  grid-column: 1 / -1;
+  margin-top: 4px;
+}
+.skeleton-card {
+  min-height: 320px;
+  background: linear-gradient(90deg, #1e2233 25%, #252a3d 50%, #1e2233 75%);
+  background-size: 200% 100%;
+  animation: shine 1.4s infinite;
+  &.wide {
+    grid-column: 1 / -1;
+    min-height: 280px;
+  }
+}
+@keyframes shine {
+  to {
+    background-position: -200% 0;
+  }
+}
+@media (max-width: 1250px) {
+  .dashboard-page {
+    padding-top: 24px;
+  }
+  .dashboard-grid {
+    grid-template-columns: minmax(0, 1.8fr) minmax(210px, 0.7fr);
+    align-items: start;
+  }
+  .work-card {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+  .goals-card {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .right-stack {
+    grid-column: 2;
+    grid-row: 2;
+  }
+  .accounts-card {
+    grid-column: 1 / -1;
+    grid-row: 3;
+  }
+}
+@media (max-width: 760px) {
+  .dashboard-page {
+    padding: 18px 14px 40px;
+  }
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+  .work-card,
+  .goals-card,
+  .right-stack,
+  .accounts-card {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}

@@ -1,0 +1,158 @@
+:host {
+  display: block;
+}
+.account-page {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 24px 120px 96px;
+  color: #e5e7eb;
+}
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #8a8b98;
+  font-size: 14px;
+  margin-bottom: 28px;
+  a {
+    color: #94a3b8;
+    text-decoration: none;
+  }
+  a:hover {
+    color: #60a5fa;
+  }
+  strong {
+    color: #60a5fa;
+    font-weight: 500;
+  }
+}
+.account-policies-block {
+  margin: 38px 14px 0;
+}
+.dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(5, 8, 14, 0.75);
+}
+.dialog {
+  width: min(520px, 100%);
+  max-height: calc(100vh - 32px);
+  overflow: auto;
+  border: 1px solid #313b54;
+  border-radius: 12px;
+  background: #1e2233;
+  color: #e5e7eb;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+.dialog-header {
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  border-bottom: 1px solid #313b54;
+  h2 {
+    margin: 0;
+    font-size: 18px;
+  }
+  button {
+    border: 0;
+    background: none;
+    color: #c5cad3;
+    font-size: 22px;
+    cursor: pointer;
+  }
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+  label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: #c5cad3;
+    font-size: 12px;
+    font-weight: 700;
+    input,
+    select {
+      height: 40px;
+      border: 1px solid #313b54;
+      border-radius: 7px;
+      background: #0c0f17;
+      color: #e5e7eb;
+      padding: 0 10px;
+      color-scheme: dark;
+    }
+    span,
+    small {
+      color: #f08b8b;
+      font-size: 11px;
+      font-weight: 400;
+    }
+  }
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.primary,
+.secondary {
+  height: 38px;
+  border-radius: 7px;
+  padding: 0 14px;
+  cursor: pointer;
+  font-weight: 700;
+}
+.primary {
+  border: 0;
+  background: #3b82f6;
+  color: white;
+}
+.secondary {
+  border: 1px solid #313b54;
+  background: #232838;
+  color: #e5e7eb;
+}
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding-top: 4px;
+  button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+.loading-page {
+  padding: 60px;
+  text-align: center;
+  color: #94a3b8;
+}
+@media (max-width: 850px) {
+  .account-page {
+    padding: 16px 18px 40px;
+  }
+}
+@media (max-width: 600px) {
+  .account-page {
+    padding: 14px 12px 32px;
+  }
+  .breadcrumb {
+    flex-wrap: wrap;
+    font-size: 12px;
+  }
+  .account-policies-block {
+    margin-right: 0;
+    margin-left: 0;
+  }
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}

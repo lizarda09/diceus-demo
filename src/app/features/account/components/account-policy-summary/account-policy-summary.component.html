@@ -1,0 +1,22 @@
+<section class="account-section policies-strip" id="policies">
+  <div class="section-heading">
+    <h2 class="section-title" i18n>Policies</h2>
+    <button class="link-button" type="button" (click)="addPolicy.emit()" i18n>+ Add policy</button>
+  </div>
+  <div class="policy-cards">
+    @for (policy of policies(); track policy.id) {
+      <article class="policy-card">
+        <span class="policy-icon" [class.pending]="policy.status === 'Pending'">{{
+          policy.lob.charAt(0)
+        }}</span>
+        <div>
+          <strong>{{ lineOfBusinessLabel(policy.lob) }}</strong>
+          <span><span i18n>Premium</span> {{ formatting.currency(policy.premium) }}</span>
+          <small>{{ policy.policyNo }} · {{ statusLabel(policy.status) }}</small>
+        </div>
+      </article>
+    } @empty {
+      <div class="policy-card empty-policy" i18n>No policies are attached to this account.</div>
+    }
+  </div>
+</section>

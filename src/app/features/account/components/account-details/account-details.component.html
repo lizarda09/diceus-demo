@@ -1,0 +1,161 @@
+<section class="account-section details-section" id="account-details">
+  <h2 class="section-title" i18n>Account Details</h2>
+  <div class="details-layout">
+    <nav class="details-nav" aria-label="Account detail sections" i18n-aria-label>
+      <strong i18n>DECISION SUPPORT<span class="nav-count">4</span></strong>
+      <a class="active" href="#winnability" i18n>Winnability</a>
+      <a href="#winnability-factors" i18n>Risk Assessment</a>
+      <a href="#account-status" i18n>Documents and Compliance</a>
+      <a href="#policy-table" i18n>Policy Analysis</a>
+      <strong i18n>RISK ASSESSMENT<span class="nav-count">6</span></strong>
+      <a href="#winnability-factors" i18n>Risk factors</a>
+      <strong i18n>DOCUMENTS AND COMPLIANCE<span class="nav-count">2</span></strong>
+      <a href="#communication" i18n>Communication</a>
+    </nav>
+    <div class="winnability-details panel" id="winnability">
+      <div class="panel-heading">
+        <h2 i18n>Winnability</h2>
+        <span class="score-pill">{{ scoreSummary(account().winnability) }}</span>
+      </div>
+      <div class="winnability-top">
+        <article class="score-card">
+          <span i18n>Overall Score</span>
+          <strong>{{ formatting.percent(account().winnability) }}</strong>
+          <small i18n>Very Strong</small>
+        </article>
+        <article class="history-card">
+          <div class="mini-chart-heading">
+            <span i18n>Historical trend</span>
+            <div class="chart-ranges" role="group" aria-label="Chart date range" i18n-aria-label>
+              @for (range of ['6M', '12M']; track range) {
+                <button
+                  type="button"
+                  [class.selected]="chartRange() === range"
+                  [attr.aria-pressed]="chartRange() === range"
+                  (click)="setChartRange(range)"
+                >
+                  {{ range }}
+                </button>
+              }
+            </div>
+          </div>
+          <svg
+            class="line-chart"
+            viewBox="0 0 520 190"
+            role="img"
+            aria-labelledby="premium-chart-title premium-chart-description"
+            preserveAspectRatio="xMidYMid meet"
+          >
+            <title id="premium-chart-title" i18n>Written premium trend</title>
+            <desc id="premium-chart-description">{{ chartDescription(account().name) }}</desc>
+            <defs>
+              <linearGradient id="premium-fill" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0%" stop-color="#3b82f6" stop-opacity=".24" />
+                <stop offset="100%" stop-color="#3b82f6" stop-opacity="0" />
+              </linearGradient>
+            </defs>
+            <g class="grid-lines" aria-hidden="true">
+              <line x1="60" y1="26" x2="500" y2="26" />
+              <line x1="60" y1="74" x2="500" y2="74" />
+              <line x1="60" y1="122" x2="500" y2="122" />
+              <line x1="60" y1="142" x2="500" y2="142" />
+            </g>
+            <text class="chart-axis-label" x="54" y="30" text-anchor="end">
+              {{ formatting.currency(chartMaximum()) }}
+            </text>
+            <text class="chart-axis-label" x="54" y="146" text-anchor="end">
+              {{ formatting.currency(chartMinimum()) }}
+            </text>
+            <path class="chart-area" [attr.d]="chartAreaPath()" />
+            <path class="chart-line" [attr.d]="chartPath()" />
+            @for (point of plottedPoints(); track point.period) {
+              <g
+                class="chart-point"
+                [class.point-selected]="selectedPoint()?.period === point.period"
+                tabindex="0"
+                role="button"
+                [attr.aria-label]="chartPointAriaLabel(point)"
+                (focus)="selectChartPoint(point)"
+                (mouseenter)="selectChartPoint(point)"
+                (click)="selectChartPoint(point)"
+              >
+                <circle class="point-hit-area" [attr.cx]="point.x" [attr.cy]="point.y" r="12" />
+                <circle class="point-dot" [attr.cx]="point.x" [attr.cy]="point.y" r="4" />
+                <title>{{ chartPointTitle(point) }}</title>
+              </g>
+              <text class="chart-month" [attr.x]="point.x" y="168">
+                {{ formatting.month(point.period) }}
+              </text>
+            }
+          </svg>
+          @if (selectedPoint(); as point) {
+            <strong class="selected-point-value">{{ selectedPointLabel(point) }}</strong>
+          }
+        </article>
+        <article class="position-card">
+          <span i18n>Position</span>
+          <strong>{{ topPositionLabel(100 - account().winnability) }}</strong>
+          <div><i [style.width.%]="account().winnability"></i></div>
+          <small>{{ peerGroupLabel(account().segment) }}</small>
+        </article>
+      </div>
+      <div class="factor-grid" id="winnability-factors">
+        <article class="factor-panel strengths">
+          <h3 i18n>Increasing Winnability</h3>
+          @for (factor of strengths(); track factor.id) {
+            <div class="factor-row">
+              <span>✓</span>
+              <div>
+                <strong>{{ factor.title }}</strong><small>{{ factor.detail }}</small>
+              </div>
+              <b>{{ factor.impact }}</b>
+            </div>
+          } @empty {
+            <p class="muted" i18n>No positive factors have been recorded.</p>
+          }
+        </article>
+        <article class="factor-panel risks">
+          <h3 i18n>Decreasing Winnability</h3>
+          @for (factor of risks(); track factor.id) {
+            <div class="factor-row">
+              <span>!</span>
+              <div>
+                <strong>{{ factor.title }}</strong><small>{{ factor.detail }}</small>
+              </div>
+              <b>{{ factor.impact }}</b>
+            </div>
+          } @empty {
+            <p class="muted" i18n>No risk factors have been recorded.</p>
+          }
+        </article>
+      </div>
+      <article class="ai-recommendations">
+        <div>
+          <h3 i18n>✧ AI-Powered Recommendations</h3>
+          <p i18n>Recommended next steps to strengthen this account's renewal position.</p>
+        </div>
+        @for (recommendation of actions(); track recommendation.id) {
+          <div class="recommendation-row">
+            <div>
+              <strong>{{ recommendation.title }}</strong>
+              <p>{{ recommendation.detail }}</p>
+            </div>
+            <button
+              type="button"
+              [disabled]="appliedRecommendations().has(recommendation.id)"
+              (click)="applyRecommendation(recommendation)"
+            >
+              @if (appliedRecommendations().has(recommendation.id)) {
+                <span i18n>Added</span>
+              } @else {
+                <span i18n>Apply</span>
+              }
+            </button>
+          </div>
+        } @empty {
+          <p class="muted" i18n>No recommendations are available.</p>
+        }
+      </article>
+    </div>
+  </div>
+</section>

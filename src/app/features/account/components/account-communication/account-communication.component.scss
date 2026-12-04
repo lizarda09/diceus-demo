@@ -1,0 +1,124 @@
+:host {
+  display: block;
+}
+.account-section {
+  margin-top: 38px;
+}
+.section-heading {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.section-title {
+  margin: 0;
+  color: #e5e7eb;
+  font-size: 28px;
+  font-weight: 400;
+}
+.communication-tabs {
+  display: flex;
+  gap: 8px;
+  button {
+    border: 1px solid #313b54;
+    border-radius: 18px;
+    background: #1e2233;
+    color: #94a3b8;
+    padding: 8px 16px;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  button.selected {
+    background: #1e40af;
+    border-color: #3b82f6;
+    color: white;
+  }
+}
+.communication-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-top: 14px;
+}
+.message-card {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid #3b82f6;
+  border-radius: 18px;
+  background: #1e2233;
+  h3 {
+    margin: 12px 0 8px;
+    color: #e5e7eb;
+    font-size: 18px;
+    font-weight: 500;
+  }
+  .message-copy {
+    margin: 12px 0 0;
+    color: #c5cad3;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+}
+.message-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  strong {
+    color: #c5cad3;
+    font-size: 13px;
+    font-weight: 500;
+  }
+  time {
+    margin-left: auto;
+    color: #8a8b98;
+    font-size: 11px;
+  }
+}
+.message-badge {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #293c66;
+  color: #60a5fa;
+  font-size: 11px;
+}
+.attachment {
+  margin-top: 12px;
+  padding: 8px 12px;
+  border: 1px solid #313b54;
+  border-radius: 8px;
+  background: #232838;
+  color: #94a3b8;
+  font-size: 11px;
+  cursor: pointer;
+}
+.message-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+  span {
+    color: #3bb979;
+    font-size: 11px;
+  }
+  button {
+    border: 0;
+    border-radius: 20px;
+    background: #3b82f6;
+    color: white;
+    padding: 8px 18px;
+    font-size: 11px;
+    cursor: pointer;
+  }
+}
+.muted {
+  color: #8a8b98;
+  font-size: 13px;
+}
+@media (max-width: 600px) {
+  .communication-grid {
+    gap: 8px;
+  }
+}

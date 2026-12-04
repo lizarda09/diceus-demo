@@ -1,0 +1,39 @@
+<section class="account-section communication-section" id="communication">
+  <div class="section-heading">
+    <h2 class="section-title" i18n>Communication</h2>
+    <div class="communication-tabs">
+      <button type="button" class="selected" (click)="notifyRecentMessages()" i18n>Recent</button>
+      <button type="button" (click)="notifyReplies()" i18n>Replies</button>
+    </div>
+  </div>
+  <div class="communication-grid">
+    @for (message of messages(); track message.id) {
+      <article class="message-card">
+        <div class="message-meta">
+          <span class="message-badge">{{ message.initial }}</span>
+          <strong>{{ message.author }}</strong>
+          <time>{{ message.time }}</time>
+        </div>
+        <p class="message-copy">{{ message.text }}</p>
+        @for (file of message.attachments; track file) {
+          <button class="attachment" type="button" (click)="notifyOpenAttachment(file)">
+            ▧ {{ file }}
+          </button>
+        }
+        <div class="message-actions">
+          <span i18n>Account update</span>
+          <button
+            type="button"
+            aria-label="Reply to message"
+            i18n-aria-label
+            (click)="notifyReply()"
+          >
+            <ng-container i18n>Reply</ng-container>
+          </button>
+        </div>
+      </article>
+    } @empty {
+      <p class="muted" i18n>No account communications are available.</p>
+    }
+  </div>
+</section>

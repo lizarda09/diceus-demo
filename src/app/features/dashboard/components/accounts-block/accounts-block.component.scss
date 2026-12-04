@@ -1,0 +1,556 @@
+:host {
+  display: block;
+  min-width: 0;
+}
+.card {
+  min-width: 0;
+  background: #1e2233;
+  border: 1px solid #313b54;
+  border-radius: 12px;
+}
+.accounts-toolbar {
+  min-height: 58px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 18px;
+  border-bottom: 1px solid #293245;
+  h2 {
+    margin: 0;
+    color: #e5e7eb;
+    font-size: 20px;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+}
+.account-search {
+  min-width: 160px;
+  max-width: 220px;
+  flex: 0 1 220px;
+  input {
+    height: 32px;
+    border-radius: 18px;
+    padding: 0 12px;
+    font-size: 10px;
+  }
+}
+.table-actions {
+  display: flex;
+  gap: 6px;
+  margin-left: 0;
+  button {
+    height: 30px;
+    padding: 0 13px;
+    border: 1px solid #3b82f6;
+    border-radius: 15px;
+    background: transparent;
+    color: #60a5fa;
+    font-size: 10px;
+    cursor: pointer;
+  }
+  button.selected,
+  button:hover {
+    background: #1e40af;
+    color: white;
+  }
+  .new-account {
+    background: #3b82f6;
+    color: white;
+  }
+}
+.filters {
+  display: flex;
+  gap: 12px;
+  padding: 10px 16px 12px;
+  label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #94a3b8;
+    font-size: 10px;
+  }
+  select {
+    min-width: 120px;
+    height: 28px;
+    border: 1px solid #313b54;
+    border-radius: 6px;
+    background: #232838;
+    color: #e5e7eb;
+    padding: 0 8px;
+  }
+}
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 11px;
+  th {
+    height: 32px;
+    padding: 0 10px;
+    background: #232838;
+    color: #94a3b8;
+    font-size: 9px;
+    font-weight: 500;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  td {
+    height: 45px;
+    padding: 0 10px;
+    color: #c5cad3;
+    border-bottom: 1px solid #2c3348;
+    white-space: nowrap;
+  }
+  tbody tr:last-child td {
+    border-bottom: 0;
+  }
+}
+.accounts-table {
+  min-width: 1600px;
+  table-layout: auto;
+  th {
+    height: 36px;
+    padding: 0 14px;
+    font-size: 10px;
+  }
+  th button {
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font-size: inherit;
+    text-transform: inherit;
+    cursor: pointer;
+  }
+  td {
+    height: 60px;
+    padding: 0 14px;
+    font-size: 12px;
+  }
+  tbody tr {
+    cursor: pointer;
+  }
+  tbody tr:nth-child(even) {
+    background: #232838;
+  }
+  tbody tr:hover,
+  tbody tr:focus {
+    background: #293245;
+    outline: none;
+  }
+  td:first-child {
+    min-width: 210px;
+    strong {
+      display: block;
+      color: #e5e7eb;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    small {
+      display: block;
+      margin-top: 3px;
+      color: #8a8b98;
+      font-size: 11px;
+    }
+  }
+  .status-indicator {
+    font-size: 12px;
+    i {
+      width: 8px;
+      height: 8px;
+      margin-right: 7px;
+    }
+  }
+  .loss-ratio,
+  .appetite,
+  .triage {
+    padding: 5px 10px;
+    font-size: 10px;
+  }
+  .loss-ratio {
+    min-width: 46px;
+  }
+  .winnability {
+    gap: 2px;
+    padding: 3px 7px;
+    i {
+      width: 5px;
+      height: 5px;
+    }
+    small {
+      margin-left: 4px;
+      font-size: 9px;
+    }
+  }
+  .more-button {
+    width: 28px;
+    height: 28px;
+    font-size: 16px;
+  }
+}
+.status-indicator {
+  color: #e5e7eb;
+  font-size: 10px;
+  white-space: nowrap;
+  i {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin-right: 5px;
+    border-radius: 50%;
+    background: #3b82f6;
+  }
+  &.pending i {
+    background: #fdd261;
+  }
+  &.completed i {
+    background: #3bb979;
+  }
+  &.active i {
+    background: #3bb979;
+  }
+  &.review i {
+    background: #fdd261;
+  }
+  &.inactive i {
+    background: #f08080;
+  }
+}
+.more-button {
+  width: 24px;
+  height: 24px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+}
+.more-button:hover {
+  background: #313b54;
+  color: white;
+}
+.blue-value {
+  color: #3b82f6 !important;
+  font-weight: 700;
+}
+.loss-ratio,
+.appetite,
+.triage {
+  display: inline-block;
+  border-radius: 14px;
+  padding: 3px 8px;
+  text-align: center;
+  font-size: 8px;
+}
+.loss-ratio {
+  min-width: 36px;
+  background: #1b614d;
+  color: #7de0b0;
+}
+.loss-ratio.caution {
+  background: #615023;
+  color: #fdd261;
+}
+.loss-ratio.high-risk {
+  background: #652d38;
+  color: #ff8585;
+}
+.appetite {
+  background: #293c66;
+  color: #c5cad3;
+  text-transform: uppercase;
+}
+.triage {
+  border: 1px solid #3b82f6;
+  color: #60a5fa;
+}
+.winnability {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  padding: 2px 5px;
+  border: 1px solid #3b82f6;
+  border-radius: 12px;
+  white-space: nowrap;
+  i {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: #3b82f6;
+  }
+  i.muted {
+    background: #313b54;
+  }
+  small {
+    margin-left: 3px;
+    color: #60a5fa;
+    font-size: 7px;
+  }
+}
+.account-actions-cell {
+  position: relative;
+  text-align: center;
+}
+.account-context-menu {
+  position: absolute;
+  z-index: 10;
+  top: 50%;
+  right: calc(100% - 2px);
+  transform: translateY(-50%);
+  padding: 3px;
+  border: 1px solid #313b54;
+  border-radius: 8px;
+  background: #1e2233;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  button {
+    width: 100%;
+    min-height: 22px;
+    border: 0;
+    border-radius: 5px;
+    background: transparent;
+    color: #ff8585;
+    padding: 0 6px;
+    font-size: 8px;
+    text-align: left;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  button:hover {
+    background: #3a2a34;
+  }
+}
+.pagination {
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 5px;
+  padding: 0 14px;
+  color: #8a8b98;
+  font-size: 9px;
+  span {
+    margin-right: auto;
+  }
+  button {
+    width: 24px;
+    height: 24px;
+    border: 1px solid #313b54;
+    border-radius: 5px;
+    background: #232838;
+    color: #c5cad3;
+    cursor: pointer;
+  }
+  button.current {
+    background: #3b82f6;
+    border-color: #3b82f6;
+    color: white;
+  }
+  button:disabled {
+    opacity: 0.4;
+  }
+}
+.empty-state {
+  padding: 35px;
+  text-align: center;
+  color: #94a3b8;
+}
+.empty-state h3 {
+  margin: 6px 0;
+  color: #e5e7eb;
+}
+.table-skeleton {
+  padding: 32px;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 12px;
+}
+.account-dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(5, 8, 14, 0.75);
+}
+.account-dialog {
+  width: min(640px, 100%);
+  max-height: calc(100vh - 32px);
+  overflow: auto;
+  border: 1px solid #313b54;
+  border-radius: 12px;
+  background: #1e2233;
+  color: #e5e7eb;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+.account-dialog-header {
+  min-height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 20px;
+  border-bottom: 1px solid #313b54;
+  h2 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 600;
+  }
+  p {
+    margin: 4px 0 0;
+    color: #94a3b8;
+    font-size: 11px;
+  }
+  button {
+    width: 30px;
+    height: 30px;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: #c5cad3;
+    font-size: 22px;
+    cursor: pointer;
+  }
+  button:hover {
+    background: #313b54;
+  }
+  button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+.account-dialog-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 18px 20px 20px;
+}
+.account-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  label {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 6px;
+    color: #c5cad3;
+    font-size: 11px;
+    font-weight: 500;
+  }
+  input,
+  select {
+    width: 100%;
+    min-width: 0;
+    height: 36px;
+    border: 1px solid #313b54;
+    border-radius: 7px;
+    background: #0c0f17;
+    color: #e5e7eb;
+    padding: 0 10px;
+    color-scheme: dark;
+    font: inherit;
+  }
+  input:focus,
+  select:focus {
+    border-color: #3b82f6;
+    outline: 2px solid rgba(59, 130, 246, 0.2);
+  }
+  small {
+    color: #f08b8b;
+    font-size: 10px;
+    font-weight: 400;
+  }
+  .wide-field {
+    grid-column: 1 / -1;
+  }
+}
+.account-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding-top: 4px;
+  button {
+    height: 36px;
+    border-radius: 7px;
+    padding: 0 14px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .primary {
+    border: 0;
+    background: #3b82f6;
+    color: white;
+  }
+  .secondary {
+    border: 1px solid #313b54;
+    background: #232838;
+    color: #e5e7eb;
+  }
+  button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+.delete-account-actions {
+  padding: 4px 20px 20px;
+}
+.delete-confirm-copy {
+  margin: 0;
+  padding: 20px;
+  color: #c5cad3;
+  font-size: 13px;
+  strong {
+    color: #e5e7eb;
+    font-weight: 600;
+  }
+}
+.account-dialog-actions .danger {
+  border: 1px solid #7f303a;
+  background: #652d38;
+  color: #ffd7da;
+}
+.account-dialog-actions .danger:hover {
+  background: #7f303a;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+@media (max-width: 760px) {
+  .accounts-toolbar {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 12px;
+    gap: 8px;
+  }
+  .account-search {
+    order: 3;
+    flex-basis: 100%;
+    max-width: none;
+  }
+  .table-actions {
+    margin-left: 0;
+  }
+  .filters {
+    flex-wrap: wrap;
+  }
+  .account-form-grid {
+    grid-template-columns: 1fr;
+  }
+  .account-form-grid .wide-field {
+    grid-column: auto;
+  }
+}

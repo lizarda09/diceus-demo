@@ -1,0 +1,119 @@
+@if (account(); as account) {
+  <div class="account-page">
+    <nav class="breadcrumb" aria-label="Breadcrumb" i18n-aria-label>
+      <a routerLink="/dashboard" i18n>Dashboard</a><span>/</span
+      ><a routerLink="/dashboard" i18n>Accounts</a><span>/</span><strong>{{ account.name }}</strong>
+    </nav>
+
+    <app-account-overview [account]="account"></app-account-overview>
+    <app-account-metrics [account]="account" [policies]="policies()"></app-account-metrics>
+    <app-account-policy-summary
+      [policies]="policies()"
+      (addPolicy)="openEditor()"
+    ></app-account-policy-summary>
+    <app-account-status [account]="account"></app-account-status>
+    <app-account-details
+      [account]="account"
+      [performance]="performance()"
+      [recommendations]="recommendations()"
+    ></app-account-details>
+    <app-account-communication [messages]="messages()"></app-account-communication>
+
+    <app-policies-block
+      id="policy-table"
+      class="account-policies-block"
+      [policies]="policies()"
+      [loading]="policiesLoading()"
+      (editPolicy)="openEditor($event)"
+      (deletePolicy)="deletePolicy($event)"
+    ></app-policies-block>
+  </div>
+
+  @if (editorOpen()) {
+    <div class="dialog-backdrop" role="presentation" (click)="closeEditor()">
+      <div
+        class="dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="policy-title"
+        (click)="$event.stopPropagation()"
+      >
+        <div class="dialog-header">
+          <h2 id="policy-title">
+            @if (editingPolicy()) {
+              <span i18n>Edit policy</span>
+            } @else {
+              <span i18n>Add policy</span>
+            }
+          </h2>
+          <button type="button" (click)="closeEditor()" aria-label="Close" i18n-aria-label>
+            ×
+          </button>
+        </div>
+        <form [formGroup]="policyForm" (ngSubmit)="submitPolicy()" novalidate>
+          <label>
+            <span i18n>Policy number</span>
+            <input formControlName="policyNo" placeholder="17030212" i18n-placeholder />
+            <small *ngIf="policyForm.controls.policyNo.pending" i18n>Checking uniqueness...</small>
+            <span
+              *ngIf="
+                policyForm.controls.policyNo.touched &&
+                policyForm.controls.policyNo.hasError('required')
+              "
+              i18n
+              >Policy number is required.</span
+            >
+            <span *ngIf="policyForm.controls.policyNo.hasError('policyNumberTaken')" i18n
+              >This policy number already exists.</span
+            >
+          </label>
+          <div class="form-row">
+            <label>
+              <span i18n>Line of business</span>
+              <select formControlName="lob">
+                <option value="Marine Cargo" i18n>Marine Cargo</option>
+                <option value="General Liability" i18n>General Liability</option>
+                <option value="Workers Comp" i18n>Workers Comp</option>
+                <option value="Umbrella" i18n>Umbrella</option>
+                <option value="Property" i18n>Property</option>
+                <option value="Casualty" i18n>Casualty</option>
+                <option value="Cyber" i18n>Cyber</option>
+              </select>
+            </label>
+            <label
+              ><span i18n>Premium</span><input type="number" formControlName="premium"
+            /></label>
+          </div>
+          <div class="form-row">
+            <label>
+              <span i18n>Status</span>
+              <select formControlName="status">
+                <option value="Active" i18n>Active</option>
+                <option value="Pending" i18n>Pending</option>
+                <option value="Expired" i18n>Expired</option>
+              </select>
+            </label>
+            <label
+              ><span i18n>Effective</span><input type="date" formControlName="effective"
+            /></label>
+          </div>
+          <label
+            ><span i18n>Expiration</span><input type="date" formControlName="expiration"
+          /></label>
+          <div class="dialog-actions">
+            <button type="button" class="secondary" (click)="closeEditor()" i18n>Cancel</button>
+            <button type="submit" class="primary" [disabled]="policyForm.invalid || submitting()">
+              @if (submitting()) {
+                <span i18n>Saving...</span>
+              } @else {
+                <span i18n>Save policy</span>
+              }
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  }
+} @else {
+  <div class="loading-page" i18n>Loading account...</div>
+}

@@ -1,0 +1,56 @@
+<section class="card">
+  <div class="card-header"><h2 i18n>Portfolio goals</h2></div>
+  <div class="goals-list">
+    @for (goal of goals(); track goal.name) {
+      <article
+        class="goal"
+        [class.threshold-goal]="goal.kind !== 'financial'"
+        [class.financial-goal]="goal.kind === 'financial'"
+        [class.loss-ratio-goal]="goal.kind === 'loss-ratio'"
+        [class.retention-goal]="goal.kind === 'retention'"
+      >
+        <div class="goal-label">
+          <span>{{ goal.name }}</span>
+        </div>
+        @if (goal.kind === 'financial') {
+          <div class="financial-progress">
+            <div
+              class="financial-track"
+              role="progressbar"
+              [attr.aria-label]="goal.name"
+              [attr.aria-valuenow]="goal.progress"
+              [attr.aria-valuetext]="goalValueText(goal)"
+              aria-valuemin="0"
+              aria-valuemax="100"
+            >
+              <span [style.width.%]="goal.progress">{{ goal.actualLabel }}</span>
+            </div>
+            <strong>{{ goal.targetLabel }}</strong>
+          </div>
+          <small class="goal-result">{{ goal.resultLabel }}</small>
+        } @else {
+          <div
+            class="threshold-track"
+            [class.loss-ratio]="goal.kind === 'loss-ratio'"
+            [class.retention]="goal.kind === 'retention'"
+            role="img"
+            [attr.aria-label]="goalAriaLabel(goal)"
+          >
+            <span
+              class="goal-marker target-marker"
+              [class.label-only]="goal.kind === 'retention'"
+              [style.left.%]="goal.targetPosition"
+              ><small>{{ goal.targetLabel }}</small></span
+            >
+            <span class="goal-marker actual-marker" [style.left.%]="goal.actualPosition"
+              ><strong>{{ goal.actualLabel }}</strong></span
+            >
+          </div>
+          <div class="goal-outcome">
+            <small>{{ goal.resultLabel }}</small>
+          </div>
+        }
+      </article>
+    }
+  </div>
+</section>

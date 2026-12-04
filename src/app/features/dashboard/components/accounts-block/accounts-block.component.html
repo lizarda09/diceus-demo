@@ -1,0 +1,380 @@
+<section
+  class="card accounts-card"
+  (click)="closeAccountMenu()"
+  (keydown.escape)="closeAccountMenu()"
+>
+  <div class="accounts-toolbar">
+    <h2 i18n>My Accounts</h2>
+    <label class="account-search header-search"
+      ><span class="sr-only" i18n>Search accounts</span
+      ><input
+        [ngModel]="searchText()"
+        (ngModelChange)="setSearch($event)"
+        placeholder="Search"
+        i18n-placeholder
+    /></label>
+    <div class="table-actions">
+      <button
+        type="button"
+        (click)="filtersOpen.update((value) => !value)"
+        [attr.aria-expanded]="filtersOpen()"
+      >
+        <ng-container i18n>Filter</ng-container>
+      </button>
+      <button type="button" (click)="setSort('premium')" i18n>Sort</button>
+      <button
+        type="button"
+        [class.selected]="groupBySegment()"
+        [attr.aria-pressed]="groupBySegment()"
+        (click)="toggleGroup()"
+      >
+        <ng-container i18n>Group</ng-container>
+      </button>
+      <button type="button" class="new-account" (click)="openAccountDialog()" i18n>+ New</button>
+    </div>
+  </div>
+  @if (filtersOpen()) {
+    <div class="filters">
+      <label
+        ><span i18n>Status</span>
+        <select [ngModel]="statusFilter()" (ngModelChange)="setStatus($event)">
+          <option value="All" i18n>All</option>
+          <option value="Active" i18n>Active</option>
+          <option value="Under Review" i18n>Under Review</option>
+          <option value="Inactive" i18n>Inactive</option>
+        </select>
+      </label>
+      <label
+        ><span i18n>Segment</span>
+        <select [ngModel]="segmentFilter()" (ngModelChange)="setSegment($event)">
+          <option value="All" i18n>All</option>
+          <option value="Mid-Market" i18n>Mid-Market</option>
+          <option value="Enterprise" i18n>Enterprise</option>
+          <option value="Small Business" i18n>Small Business</option>
+        </select>
+      </label>
+    </div>
+  }
+  @if (loading()) {
+    <div class="table-skeleton" i18n>Loading accounts...</div>
+  } @else if (pagedAccounts().length) {
+    <div class="table-wrap">
+      <table class="accounts-table">
+        <thead>
+          <tr>
+            <th>
+              <button type="button" (click)="setSort('name')" i18n>Account name / type</button>
+            </th>
+            <th i18n>Line</th>
+            <th i18n>Broker</th>
+            <th>
+              <button type="button" (click)="setSort('renewalDate')" i18n>Renewal date</button>
+            </th>
+            <th><button type="button" (click)="setSort('premium')" i18n>Premium</button></th>
+            <th i18n>Rated premium</th>
+            <th i18n>Loss ratio</th>
+            <th i18n>Appetite</th>
+            <th i18n>Status</th>
+            <th i18n>Triage</th>
+            <th i18n>Winnability</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (account of pagedAccounts(); track account.id) {
+            <tr tabindex="0" [routerLink]="['/accounts', account.id]">
+              <td>
+                <strong>{{ account.name }}</strong><small>{{
+                  segmentLabel(account.segment)
+                }}</small>
+              </td>
+              <td>{{ lineOfBusinessLabel(account.lineOfBusiness) }}</td>
+              <td>{{ account.broker }}</td>
+              <td>{{ formatting.date(account.renewalDate) }}</td>
+              <td class="blue-value">{{ formatting.currency(account.premium) }}</td>
+              <td>{{ formatting.currency(account.ratedPremium) }}</td>
+              <td>
+                <span
+                  class="loss-ratio"
+                  [class.caution]="account.lossRatio >= 35"
+                  [class.high-risk]="account.lossRatio >= 60"
+                  >{{ formatting.percent(account.lossRatio, { maximumFractionDigits: 0 }) }}</span
+                >
+              </td>
+              <td>
+                <span class="appetite">{{ appetiteLabel(account.appetite) }}</span>
+              </td>
+              <td>
+                <span
+                  class="status-indicator"
+                  [class.active]="account.status === 'Active'"
+                  [class.review]="account.status === 'Under Review'"
+                  [class.inactive]="account.status === 'Inactive'"
+                  ><i></i>{{ statusLabel(account.status) }}</span
+                >
+              </td>
+              <td>
+                <span class="triage">{{ account.triage }}</span>
+              </td>
+              <td>
+                <span
+                  class="winnability"
+                  role="img"
+                  aria-label="Winnability: {{ winnabilityLabel(account.winnability) }}"
+                  i18n-aria-label
+                >
+                  @for (_ of [].constructor(5); track $index) {
+                    <i [class.muted]="$index >= winnabilityDots(account.winnability)"></i>
+                  }
+                  <small>{{ winnabilityLabel(account.winnability) }}</small></span
+                >
+              </td>
+              <td class="account-actions-cell">
+                <button
+                  class="more-button"
+                  type="button"
+                  aria-label="More actions for {{ account.name }}"
+                  i18n-aria-label
+                  [attr.aria-haspopup]="'menu'"
+                  [attr.aria-expanded]="openAccountMenuId() === account.id"
+                  [attr.aria-controls]="'account-menu-' + account.id"
+                  (click)="toggleAccountMenu(account.id, $event)"
+                >
+                  ⋮
+                </button>
+                @if (openAccountMenuId() === account.id) {
+                  <div class="account-context-menu" role="menu" [id]="'account-menu-' + account.id">
+                    <button
+                      type="button"
+                      role="menuitem"
+                      (click)="requestAccountDelete(account, $event)"
+                    >
+                      <ng-container i18n>Delete account</ng-container>
+                    </button>
+                  </div>
+                }
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+    <div class="pagination">
+      <span>{{ accountCountLabel(filteredAccounts().length) }}</span>
+      <button
+        type="button"
+        [disabled]="page() === 1"
+        (click)="changePage(page() - 1)"
+        aria-label="Previous page"
+        i18n-aria-label
+      >
+        ‹
+      </button>
+      @for (_ of [].constructor(totalPages()); track $index) {
+        <button
+          type="button"
+          [class.current]="page() === $index + 1"
+          (click)="changePage($index + 1)"
+        >
+          {{ $index + 1 }}
+        </button>
+      }
+      <button
+        type="button"
+        [disabled]="page() === totalPages()"
+        (click)="changePage(page() + 1)"
+        aria-label="Next page"
+        i18n-aria-label
+      >
+        ›
+      </button>
+    </div>
+  } @else {
+    <div class="empty-state">
+      <span>◎</span>
+      <h3 i18n>No accounts found</h3>
+      <p i18n>Try changing the selected filters.</p>
+    </div>
+  }
+</section>
+@if (accountDialogOpen()) {
+  <div
+    class="account-dialog-backdrop"
+    role="presentation"
+    (click)="closeAccountDialog()"
+    (keydown.escape)="closeAccountDialog()"
+  >
+    <section
+      class="account-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="account-dialog-title"
+      (click)="$event.stopPropagation()"
+    >
+      <header class="account-dialog-header">
+        <div>
+          <h2 id="account-dialog-title" i18n>Create account</h2>
+          <p i18n>New accounts start in Under Review.</p>
+        </div>
+        <button
+          type="button"
+          aria-label="Close dialog"
+          i18n-aria-label
+          [disabled]="savingAccount()"
+          (click)="closeAccountDialog()"
+        >
+          ×
+        </button>
+      </header>
+      <form
+        class="account-dialog-form"
+        [formGroup]="accountForm"
+        (ngSubmit)="createAccount()"
+        novalidate
+      >
+        <div class="account-form-grid">
+          <label
+            ><span i18n>Account name</span>
+            <input formControlName="name" autocomplete="organization" autofocus />
+            @if (
+              accountForm.controls.name.touched && accountForm.controls.name.hasError('required')
+            ) {
+              <small i18n>Account name is required.</small>
+            }
+            @if (
+              accountForm.controls.name.touched && accountForm.controls.name.hasError('minlength')
+            ) {
+              <small i18n>Enter at least 2 characters.</small>
+            }
+          </label>
+          <label
+            ><span i18n>Segment</span>
+            <select formControlName="segment">
+              <option value="Mid-Market" i18n>Mid-Market</option>
+              <option value="Enterprise" i18n>Enterprise</option>
+              <option value="Small Business" i18n>Small Business</option>
+            </select>
+          </label>
+          <label
+            ><span i18n>Line of business</span>
+            <select formControlName="lineOfBusiness">
+              <option value="Property" i18n>Property</option>
+              <option value="Casualty" i18n>Casualty</option>
+              <option value="Workers Comp" i18n>Workers Comp</option>
+              <option value="Cyber" i18n>Cyber</option>
+              <option value="Marine Cargo" i18n>Marine Cargo</option>
+              <option value="General Liability" i18n>General Liability</option>
+            </select>
+          </label>
+          <label
+            ><span i18n>Broker</span>
+            <input formControlName="broker" autocomplete="organization" />
+            @if (accountForm.controls.broker.touched && accountForm.controls.broker.invalid) {
+              <small i18n>Broker is required.</small>
+            }
+          </label>
+          <label
+            ><span i18n>Account owner</span>
+            <input formControlName="owner" autocomplete="name" />
+            @if (accountForm.controls.owner.touched && accountForm.controls.owner.invalid) {
+              <small i18n>Account owner is required.</small>
+            }
+          </label>
+          <label
+            ><span i18n>Renewal date</span>
+            <input type="date" formControlName="renewalDate" />
+            @if (
+              accountForm.controls.renewalDate.touched && accountForm.controls.renewalDate.invalid
+            ) {
+              <small i18n>Renewal date is required.</small>
+            }
+          </label>
+          <label
+            ><span i18n>Annual premium</span>
+            <input type="number" formControlName="premium" min="1" step="1000" />
+            @if (accountForm.controls.premium.touched && accountForm.controls.premium.invalid) {
+              <small i18n>Enter a premium greater than zero.</small>
+            }
+          </label>
+          <label class="wide-field"
+            ><span i18n>Address</span>
+            <input formControlName="address" autocomplete="street-address" />
+            @if (accountForm.controls.address.touched && accountForm.controls.address.invalid) {
+              <small i18n>Address is required.</small>
+            }
+          </label>
+        </div>
+        <div class="account-dialog-actions">
+          <button
+            type="button"
+            class="secondary"
+            [disabled]="savingAccount()"
+            (click)="closeAccountDialog()"
+          >
+            <span i18n>Cancel</span>
+          </button>
+          <button type="submit" class="primary" [disabled]="accountForm.invalid || savingAccount()">
+            @if (savingAccount()) {
+              <span i18n>Creating...</span>
+            } @else {
+              <span i18n>Create account</span>
+            }
+          </button>
+        </div>
+      </form>
+    </section>
+  </div>
+}
+@if (accountToDelete(); as account) {
+  <div class="account-dialog-backdrop" role="presentation" (click)="closeAccountDeleteDialog()">
+    <section
+      class="account-dialog"
+      role="alertdialog"
+      aria-modal="true"
+      aria-labelledby="delete-account-title"
+      aria-describedby="delete-account-description"
+      (click)="$event.stopPropagation()"
+    >
+      <header class="account-dialog-header">
+        <div>
+          <h2 id="delete-account-title" i18n>Delete account?</h2>
+          <p i18n>This action cannot be undone.</p>
+        </div>
+        <button
+          type="button"
+          aria-label="Close dialog"
+          i18n-aria-label
+          [disabled]="deletingAccount()"
+          (click)="closeAccountDeleteDialog()"
+        >
+          ×
+        </button>
+      </header>
+      <p class="delete-confirm-copy" id="delete-account-description">
+        {{ deleteConfirmation(account.name) }}
+      </p>
+      <div class="account-dialog-actions delete-account-actions">
+        <button
+          type="button"
+          class="secondary"
+          [disabled]="deletingAccount()"
+          (click)="closeAccountDeleteDialog()"
+        >
+          <span i18n>Cancel</span>
+        </button>
+        <button
+          type="button"
+          class="danger"
+          [disabled]="deletingAccount()"
+          (click)="deleteAccount(account)"
+        >
+          @if (deletingAccount()) {
+            <span i18n>Deleting...</span>
+          } @else {
+            <span i18n>Delete account</span>
+          }
+        </button>
+      </div>
+    </section>
+  </div>
+}

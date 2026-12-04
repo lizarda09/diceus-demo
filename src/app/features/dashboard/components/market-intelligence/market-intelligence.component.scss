@@ -1,0 +1,61 @@
+:host {
+  display: block;
+  min-width: 0;
+}
+.card {
+  min-width: 0;
+  background: #1e2233;
+  border: 1px solid #313b54;
+  border-radius: 12px;
+}
+.card-header {
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  h2 {
+    margin: 0;
+    color: #e5e7eb;
+    font-size: 15px;
+    font-weight: 500;
+  }
+}
+.news-list {
+  padding: 0 14px 5px;
+  article {
+    display: grid;
+    grid-template-columns: 9px 1fr;
+    gap: 8px;
+    padding: 6px 0;
+    border-bottom: 1px solid #313b54;
+    &:last-child {
+      border-bottom: 0;
+    }
+  }
+  h3 {
+    margin: 0;
+    color: #e5e7eb;
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 1.45;
+  }
+  p {
+    margin: 2px 0 0;
+    color: #8a8b98;
+    font-size: 9px;
+  }
+}
+.news-dot {
+  width: 8px;
+  height: 8px;
+  margin-top: 3px;
+  border-radius: 50%;
+  background: #b93b3b;
+  &.cyber {
+    background: #fdd261;
+  }
+  &.property {
+    background: #1e40af;
+  }
+}

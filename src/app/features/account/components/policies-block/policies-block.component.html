@@ -1,0 +1,218 @@
+<section class="policies-block">
+  <div class="policies-heading">
+    <h2 i18n>Policies</h2>
+  </div>
+  <div class="policies-card">
+    <div class="policies-toolbar">
+      <label class="policy-search"
+        ><span class="sr-only" i18n>Search policies</span
+        ><input
+          [ngModel]="searchText()"
+          (ngModelChange)="setSearch($event)"
+          placeholder="Search"
+          i18n-placeholder
+      /></label>
+      <div class="policy-actions">
+        <button
+          type="button"
+          [attr.aria-expanded]="filtersOpen()"
+          (click)="filtersOpen.update((value) => !value)"
+        >
+          <ng-container i18n>Filter</ng-container>
+        </button>
+        <button
+          type="button"
+          [class.selected]="groupByLine()"
+          [attr.aria-pressed]="groupByLine()"
+          (click)="toggleGroup()"
+        >
+          <ng-container i18n>Group</ng-container>
+        </button>
+      </div>
+    </div>
+    @if (filtersOpen()) {
+      <div class="policy-filters">
+        <label
+          ><span i18n>Status</span>
+          <select [ngModel]="statusFilter()" (ngModelChange)="setStatus($event)">
+            <option value="All" i18n>All</option>
+            <option value="Active" i18n>Active</option>
+            <option value="Pending" i18n>Pending</option>
+            <option value="Expired" i18n>Expired</option>
+          </select>
+        </label>
+        <label
+          ><span i18n>Line</span>
+          <select [ngModel]="lineFilter()" (ngModelChange)="setLine($event)">
+            <option value="All" i18n>All</option>
+            @for (line of availableLines(); track line) {
+              <option [value]="line">{{ lineOfBusinessLabel(line) }}</option>
+            }
+          </select>
+        </label>
+      </div>
+    }
+    @if (loading()) {
+      <div class="policy-loading" i18n>Loading policies...</div>
+    } @else if (pagedPolicies().length) {
+      <div class="policy-table-wrap">
+        <table class="policies-table">
+          <thead>
+            <tr>
+              <th i18n>Line</th>
+              <th i18n>Eff. date</th>
+              <th i18n>Exp. date</th>
+              <th i18n>Status</th>
+              <th i18n>Expiring tech</th>
+              <th i18n>Expiring premium</th>
+              <th i18n>Renewal to tech</th>
+              <th i18n>Renewal tech</th>
+              <th i18n>Renewal premium</th>
+              <th i18n>Rate change</th>
+              <th i18n>Loss ratio</th>
+              <th><span class="sr-only" i18n>Actions</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (policy of pagedPolicies(); track policy.id) {
+              <tr>
+                <td class="line-cell">
+                  <span
+                    class="policy-icon"
+                    [class.marine]="policy.lob === 'Marine Cargo'"
+                    [class.liability]="policy.lob === 'General Liability'"
+                    [class.workers-comp]="policy.lob === 'Workers Comp'"
+                    [class.umbrella]="policy.lob === 'Umbrella'"
+                    [class.pending]="policy.status === 'Pending'"
+                    ><i></i
+                  ></span>
+                  <span
+                    ><strong>{{ lineOfBusinessLabel(policy.lob) }}</strong
+                    ><small>{{ policy.policyNo }}</small></span
+                  >
+                </td>
+                <td>{{ formatDate(policy.effective, policy.status) }}</td>
+                <td>{{ formatDate(policy.expiration, policy.status) }}</td>
+                <td>
+                  <span
+                    class="policy-status"
+                    [class.pending]="policy.status === 'Pending'"
+                    [class.expired]="policy.status === 'Expired'"
+                    >{{ statusLabel(policy.status) }}</span
+                  >
+                </td>
+                <td>{{ formatCurrency(policy.expiringTech) }}</td>
+                <td>{{ formatCurrency(policy.expiringPremium) }}</td>
+                <td>{{ formatCurrency(policy.renewalToTech) }}</td>
+                <td>{{ formatCurrency(policy.renewalTech) }}</td>
+                <td class="renewal-premium">{{ formatCurrency(policy.renewalPremium) }}</td>
+                <td [class.high-change]="(policy.rateChange ?? 0) >= 5">
+                  {{ formatPercent(policy.rateChange) }}
+                </td>
+                <td>
+                  <span
+                    class="loss-ratio"
+                    [class.caution]="(policy.lossRatio ?? 0) >= 45"
+                    [class.high-risk]="(policy.lossRatio ?? 0) >= 70"
+                    >{{ formatPercent(policy.lossRatio) }}</span
+                  >
+                </td>
+                <td class="policy-menu">
+                  <details>
+                    <summary aria-label="Actions for {{ policy.policyNo }}" i18n-aria-label>
+                      ⋮
+                    </summary>
+                    <div class="policy-menu-items">
+                      <button type="button" (click)="editPolicy.emit(policy)" i18n>Edit</button>
+                      <button type="button" class="delete-action" (click)="requestDelete(policy)">
+                        <ng-container i18n>Delete</ng-container>
+                      </button>
+                    </div>
+                  </details>
+                </td>
+              </tr>
+            }
+          </tbody>
+          <tfoot>
+            <tr>
+              <th scope="row">{{ totalLabel(filteredPolicies().length) }}</th>
+              <td colspan="3"></td>
+              <td>{{ formatCurrency(totals().expiringTech) }}</td>
+              <td>{{ formatCurrency(totals().expiringPremium) }}</td>
+              <td>{{ formatCurrency(totals().renewalToTech) }}</td>
+              <td>{{ formatCurrency(totals().renewalTech) }}</td>
+              <td>{{ formatCurrency(totals().renewalPremium) }}</td>
+              <td>{{ formatPercent(totals().rateChange) }}</td>
+              <td>
+                <span
+                  class="loss-ratio"
+                  [class.caution]="(totals().lossRatio ?? 0) >= 45"
+                  [class.high-risk]="(totals().lossRatio ?? 0) >= 70"
+                  >{{ formatPercent(totals().lossRatio) }}</span
+                >
+              </td>
+              <td></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+      @if (totalPages() > 1) {
+        <div class="policy-pagination">
+          <span>{{ filteredPolicies().length }} policies</span>
+          <button
+            type="button"
+            [disabled]="page() === 1"
+            (click)="changePage(page() - 1)"
+            aria-label="Previous page"
+            i18n-aria-label
+          >
+            ‹
+          </button>
+          @for (_ of [].constructor(totalPages()); track $index) {
+            <button
+              type="button"
+              [class.current]="page() === $index + 1"
+              (click)="changePage($index + 1)"
+            >
+              {{ $index + 1 }}
+            </button>
+          }
+          <button
+            type="button"
+            [disabled]="page() === totalPages()"
+            (click)="changePage(page() + 1)"
+            aria-label="Next page"
+            i18n-aria-label
+          >
+            ›
+          </button>
+        </div>
+      }
+    } @else {
+      <div class="empty-policies">
+        <h3 i18n>No matching policies</h3>
+        <p i18n>Change the filters or search term.</p>
+      </div>
+    }
+  </div>
+</section>
+@if (policyToDelete(); as policy) {
+  <div class="delete-backdrop" role="presentation" (click)="cancelDelete()">
+    <section
+      class="delete-dialog"
+      role="alertdialog"
+      aria-modal="true"
+      aria-labelledby="delete-policy-title"
+      (click)="$event.stopPropagation()"
+    >
+      <h2 id="delete-policy-title" i18n>Delete policy?</h2>
+      <p>{{ deleteConfirmation(policy.policyNo) }}</p>
+      <div>
+        <button type="button" class="cancel-delete" (click)="cancelDelete()" i18n>Cancel</button>
+        <button type="button" class="confirm-delete" (click)="confirmDelete()">
+          <ng-container i18n>Delete policy</ng-container>
+        </button>
+      </div>
+    </section>
+  </div>
+}

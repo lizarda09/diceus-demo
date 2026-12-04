@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: northstar-insurance-dashboard
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: node mock-server.js
+    healthCheckPath: /
+    envVars:
+      - key: API_PREFIX
+        value: /api
+      - key: SERVE_FRONTEND
+        value: "true"

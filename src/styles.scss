@@ -1,0 +1,251 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  font-family: Inter, 'Segoe UI', Arial, sans-serif;
+  color: #e5e7eb;
+  background: #0c0f17;
+  color-scheme: dark;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #0c0f17;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid rgba(82, 130, 176, 0.28);
+  outline-offset: 2px;
+}
+.topbar {
+  min-height: 126px;
+  display: flex;
+  flex-direction: column;
+  padding: 14px max(36px, calc((100vw - 1680px) / 2)) 0;
+  background: #0c0f17;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+.welcome-row {
+  display: flex;
+  min-height: 68px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #232838;
+  p {
+    margin: 0;
+    color: #e5e7eb;
+    font-size: 28px;
+    letter-spacing: -0.4px;
+  }
+}
+.primary-nav {
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow-x: auto;
+  a {
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 16px;
+    border: 1px solid #313b54;
+    border-radius: 24px;
+    color: #e5e7eb;
+    text-decoration: none;
+    white-space: nowrap;
+    font-size: 14px;
+    svg {
+      width: 16px;
+      height: 16px;
+      flex: none;
+    }
+    &:hover {
+      background: #1e2233;
+    }
+    &.active {
+      background: #3b82f6;
+      border-color: #3b82f6;
+      color: white;
+      font-weight: 700;
+    }
+  }
+}
+.top-actions {
+  width: min(42vw, 500px);
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.header-search {
+  flex: 1;
+  min-width: 0;
+  input {
+    width: 100%;
+    height: 40px;
+    border: 1px solid #232838;
+    border-radius: 22px;
+    background: #1e2233;
+    color: #e5e7eb;
+    padding: 0 16px;
+    font-size: 12px;
+  }
+  input::placeholder {
+    color: #8a8b98;
+  }
+  input:focus {
+    border-color: #3b82f6;
+    outline: none;
+  }
+}
+.avatar {
+  width: 42px;
+  height: 42px;
+  flex: none;
+  border: 0;
+  border-radius: 50%;
+  background: #1e40af;
+  color: #e5e7eb;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.app-main {
+  min-height: calc(100vh - 126px);
+}
+.toast {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 100;
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) 28px;
+  align-items: center;
+  gap: 12px;
+  width: min(420px, calc(100vw - 32px));
+  padding: 14px;
+  border: 1px solid rgba(74, 222, 128, 0.32);
+  border-radius: 14px;
+  background: linear-gradient(135deg, #1d293b, #151b2a);
+  color: #f8fafc;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.42);
+  backdrop-filter: blur(14px);
+  animation: toast-enter 180ms ease-out both;
+  &.error {
+    border-color: rgba(248, 113, 113, 0.42);
+    .toast-icon {
+      background: rgba(248, 113, 113, 0.14);
+      color: #fca5a5;
+    }
+  }
+}
+.toast-icon {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(74, 222, 128, 0.14);
+  color: #86efac;
+  font-size: 17px;
+  font-weight: 700;
+}
+.toast-copy {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  strong {
+    font-size: 13px;
+    font-weight: 650;
+  }
+  span {
+    color: #b6c1d2;
+    font-size: 12px;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+}
+.toast-dismiss {
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #94a3b8;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  &:hover {
+    background: rgba(148, 163, 184, 0.12);
+    color: #f8fafc;
+  }
+}
+@keyframes toast-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+@media (max-width: 720px) {
+  .topbar {
+    min-height: 108px;
+    padding: 10px 16px 0;
+  }
+  .welcome-row {
+    min-height: 48px;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-bottom: 10px;
+    p {
+      font-size: 18px;
+    }
+  }
+  .primary-nav {
+    min-height: 50px;
+    gap: 7px;
+    a {
+      min-height: 36px;
+      padding: 0 12px;
+      font-size: 12px;
+    }
+  }
+  .top-actions {
+    width: 100%;
+    gap: 9px;
+  }
+  .header-search input {
+    height: 36px;
+  }
+  .avatar {
+    width: 36px;
+    height: 36px;
+  }
+  .app-main {
+    min-height: calc(100vh - 108px);
+  }
+  .toast {
+    right: 16px;
+    bottom: 16px;
+  }
+}

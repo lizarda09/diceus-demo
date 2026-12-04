@@ -1,0 +1,48 @@
+<section class="account-overview">
+  <div class="account-profile">
+    <div class="account-identity">
+      <span class="account-logo" aria-hidden="true">{{ account().name.charAt(0) }}</span>
+      <div class="profile-main">
+        <h1>{{ account().name }}</h1>
+        <p>{{ account().address }}</p>
+      </div>
+    </div>
+    <div class="profile-facts">
+      <div>
+        <span i18n>Existing account</span><strong>{{ account().existingAccountNo }}</strong>
+      </div>
+      <div>
+        <span i18n>Broker</span><strong>{{ account().broker }}</strong>
+      </div>
+      <div>
+        <span i18n>Underwriter</span><strong>{{ account().underwriter }}</strong>
+      </div>
+    </div>
+  </div>
+  <aside class="attention-card">
+    <div class="attention-title">
+      <span class="attention-icon">!</span>
+      <div>
+        <h2 i18n>HubHealth Attention</h2>
+        <p i18n>Account items that need attention</p>
+      </div>
+    </div>
+    <div class="attention-items">
+      <div>
+        <strong>{{ accountReviewLabel(account().status) }}</strong>
+        <span>{{ formatting.date(account().renewalDate) }}</span>
+        <a href="#account-details" i18n>View details</a>
+      </div>
+      <div>
+        <strong>{{ lossControlLabel(account().lossRatio) }}</strong>
+        <span>{{ lossRatioLabel(account().lossRatio) }}</span>
+        <a href="#account-details" i18n>View details</a>
+      </div>
+      <div>
+        <strong>{{ complianceLabel(account().compliance) }}</strong>
+        <span>{{ complianceValueLabel(account().compliance) }}</span>
+        <a href="#account-status" i18n>View details</a>
+      </div>
+    </div>
+  </aside>
+</section>

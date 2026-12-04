@@ -1,0 +1,148 @@
+:host {
+  display: block;
+  min-width: 0;
+}
+.card {
+  min-width: 0;
+  background: #1e2233;
+  border: 1px solid #313b54;
+  border-radius: 12px;
+}
+.card-header {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  h2 {
+    margin: 0;
+    color: #e5e7eb;
+    font-size: 15px;
+    font-weight: 500;
+  }
+}
+.queue-tabs {
+  display: flex;
+  gap: 8px;
+  padding: 0 14px 10px;
+  overflow-x: auto;
+  button {
+    flex: none;
+    height: 30px;
+    padding: 0 14px;
+    border: 0;
+    border-radius: 18px;
+    background: #0c0f17;
+    color: #c5cad3;
+    font-size: 12px;
+    cursor: pointer;
+    &.selected {
+      background: #3b82f6;
+      color: white;
+    }
+  }
+}
+.work-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 11px;
+  th {
+    height: 30px;
+    padding: 0 10px;
+    background: #232838;
+    color: #94a3b8;
+    font-size: 9px;
+    font-weight: 500;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  td {
+    height: 42px;
+    padding: 0 10px;
+    color: #c5cad3;
+    border-bottom: 1px solid #2c3348;
+    white-space: nowrap;
+  }
+  tbody tr:last-child td {
+    border-bottom: 0;
+  }
+}
+.work-table {
+  min-width: 680px;
+  td:nth-child(2) {
+    min-width: 145px;
+    white-space: normal;
+  }
+  td:nth-child(2) strong {
+    display: block;
+    color: #e5e7eb;
+    font-weight: 500;
+  }
+  td:nth-child(2) small {
+    display: block;
+    margin-top: 2px;
+    color: #8a8b98;
+    font-size: 9px;
+  }
+}
+.originator {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #e5e7eb;
+}
+.initial {
+  width: 27px;
+  height: 27px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #293c66;
+  color: #e5e7eb;
+  font-size: 9px;
+}
+.status-indicator {
+  color: #e5e7eb;
+  font-size: 10px;
+  white-space: nowrap;
+  i {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin-right: 5px;
+    border-radius: 50%;
+    background: #3b82f6;
+  }
+  &.pending i {
+    background: #fdd261;
+  }
+  &.completed i {
+    background: #3bb979;
+  }
+}
+.more-button {
+  width: 24px;
+  height: 24px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+}
+.more-button:hover {
+  background: #313b54;
+  color: white;
+}
+.empty-queue {
+  height: 96px;
+  text-align: center;
+  color: #94a3b8;
+}

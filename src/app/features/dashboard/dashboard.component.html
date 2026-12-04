@@ -1,0 +1,23 @@
+<div class="dashboard-page">
+  @if (loading()) {
+    <div class="dashboard-grid" aria-label="Loading dashboard" i18n-aria-label>
+      <div class="card skeleton-card"></div>
+      <div class="card skeleton-card"></div>
+      <div class="card skeleton-card"></div>
+      <div class="card skeleton-card wide"></div>
+    </div>
+  } @else {
+    <div class="dashboard-grid">
+      <app-dashboard-work-queue class="work-card" [items]="workQueue()"></app-dashboard-work-queue>
+      <app-dashboard-portfolio-goals
+        class="goals-card"
+        [goals]="goals()"
+      ></app-dashboard-portfolio-goals>
+      <div class="right-stack">
+        <app-dashboard-quick-actions></app-dashboard-quick-actions>
+        <app-dashboard-market-intelligence [items]="news()"></app-dashboard-market-intelligence>
+      </div>
+      <app-accounts-block class="accounts-card"></app-accounts-block>
+    </div>
+  }
+</div>

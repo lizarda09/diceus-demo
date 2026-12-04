@@ -1,0 +1,31 @@
+<section class="account-section status-compliance-grid" id="account-status">
+  <div class="status-section">
+    <h2 class="section-title" i18n>Account Status</h2>
+    <article class="status-panel panel">
+      <div class="status-timeline" aria-label="Account lifecycle" i18n-aria-label>
+        @for (step of lifecycleSteps; track step; let i = $index) {
+          <div
+            class="timeline-step"
+            [class.done]="i <= statusStepIndex()"
+            [class.current]="i === statusStepIndex()"
+          >
+            <span>{{ i < statusStepIndex() ? '✓' : '' }}</span><small>{{ step }}</small>
+          </div>
+        }
+      </div>
+    </article>
+  </div>
+  <article class="compliance-panel panel">
+    <div class="panel-heading">
+      <h2 i18n>Compliance &amp; Documentation</h2>
+      <a href="#policies" i18n>See details ›</a>
+    </div>
+    <div class="compliance-list">
+      @for (check of complianceChecks; track check; let i = $index) {
+        <span [class.incomplete]="account().compliance !== 'Compliant' && i === 1">
+          <i>{{ account().compliance === 'Compliant' || i !== 1 ? '✓' : '!' }}</i>{{ check }}
+        </span>
+      }
+    </div>
+  </article>
+</section>

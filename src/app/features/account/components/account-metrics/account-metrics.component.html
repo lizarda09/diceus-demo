@@ -1,0 +1,52 @@
+<section class="account-section performance-section">
+  <h2 class="section-title" i18n>Performance Metrics</h2>
+  <div class="metrics-grid">
+    <article class="metric-card win-metric">
+      <div class="metric-heading">
+        <span i18n>Winnability</span><span class="blue-dots">● ● ● ●</span>
+      </div>
+      <strong i18n>Very Strong</strong>
+      <a href="#winnability" i18n>See all factors ›</a>
+    </article>
+    <article class="metric-card loss-metric">
+      <div class="metric-heading"><span i18n>Loss Ratio</span><span i18n>vs 45% target</span></div>
+      <strong>{{ formatting.percent(account().lossRatio) }}</strong>
+      <div class="loss-track">
+        <span [style.width.%]="(account().lossRatio / 45) * 100"></span>
+      </div>
+      <a href="#account-status" i18n>View history ›</a>
+    </article>
+    <article class="metric-card growth-metric">
+      <div class="metric-heading">
+        <span i18n>Premium Growth</span><span i18n>YoY increase</span>
+      </div>
+      <strong>{{ formatting.percent(account().premiumGrowth) }}</strong>
+      <p>{{ writtenPremiumLabel(account().premium) }}</p>
+      <a href="#policies" i18n>View details ›</a>
+    </article>
+    <article class="metric-card exposure-metric">
+      <div class="metric-heading"><span i18n>Exposure Distribution</span></div>
+      @for (exposure of exposureBreakdown(); track exposure.lob) {
+        <div class="exposure-row">
+          <div
+            class="exposure-track"
+            role="progressbar"
+            [attr.aria-label]="exposureAriaLabel(exposure.lob)"
+            [attr.aria-valuenow]="exposure.percent"
+            [attr.aria-valuetext]="formatting.percent(exposure.percent)"
+            aria-valuemin="0"
+            aria-valuemax="100"
+          >
+            <i [style.width.%]="exposure.percent"></i>
+          </div>
+          <span
+            >{{ lineOfBusinessLabel(exposure.lob) }}:
+            {{ formatting.percent(exposure.percent) }}</span
+          >
+        </div>
+      } @empty {
+        <p class="muted" i18n>No exposure data yet.</p>
+      }
+    </article>
+  </div>
+</section>
